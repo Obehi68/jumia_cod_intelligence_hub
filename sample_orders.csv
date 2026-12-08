@@ -1,0 +1,1201 @@
+Order_ID,Order_Date,Payment_Method,Order_Value_NGN,Delivery_Zone,Zone_Type,Address_Valid,Customer_Confirmed,Courier_ID,Delivery_Attempts,Failure_Reason,Delivery_Status,Delivery_Cost_NGN,Redelivery_Cost_NGN,Intervention_Cost_NGN
+JM-00001,2026-11-23,COD,38670.74,Other urban,Urban,True,True,Courier C,1,None,Delivered,1555.73,0.0,50.0
+JM-00002,2026-04-03,COD,51299.22,Peri-urban,Peri-urban,True,True,Courier B,1,Customer unavailable,Delivered,2140.37,0.0,80.0
+JM-00003,2026-06-06,Prepaid,19616.04,Abuja,Urban,True,True,Courier B,1,Courier delay,Delivered,2115.05,0.0,30.0
+JM-00004,2026-11-12,COD,34960.86,Abuja,Urban,True,True,Courier E,1,None,Delivered,2282.09,0.0,50.0
+JM-00005,2026-04-07,COD,13371.32,Enugu,Urban,True,True,Courier E,1,None,Delivered,713.99,0.0,80.0
+JM-00006,2026-10-14,Prepaid,17330.9,Kano,Urban,True,True,Courier D,1,Courier delay,Failed,2153.5,0.0,50.0
+JM-00007,2026-05-27,COD,37549.67,Kano,Urban,True,True,Courier B,1,None,Delivered,1144.49,0.0,120.0
+JM-00008,2026-04-18,COD,36970.07,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,743.15,0.0,0.0
+JM-00009,2026-02-21,Prepaid,31736.71,Lagos Island,Urban,True,True,Courier E,1,None,Delivered,1272.87,0.0,80.0
+JM-00010,2026-03-29,COD,8167.97,Abuja,Urban,False,False,Courier D,1,Unable to locate address,Failed,1553.79,0.0,80.0
+JM-00011,2026-04-13,COD,17081.05,Lagos Mainland,Urban,True,True,Courier D,1,None,Delivered,2141.19,0.0,50.0
+JM-00012,2026-08-10,COD,73228.08,Abuja,Urban,True,True,Courier D,1,Customer unavailable,Failed,896.47,0.0,0.0
+JM-00013,2026-07-17,COD,10993.59,Ibadan,Urban,True,True,Courier D,2,Recovered after redelivery,Delivered,1624.65,767.1,50.0
+JM-00014,2026-01-04,COD,26924.28,Ibadan,Urban,True,True,Courier E,1,Customer unavailable,Delivered,966.47,0.0,120.0
+JM-00015,2026-09-01,COD,15294.81,Ibadan,Urban,True,True,Courier D,1,Customer unavailable,Delivered,1137.41,0.0,30.0
+JM-00016,2026-10-31,COD,11896.03,Ibadan,Urban,True,True,Courier A,1,None,Delivered,2478.48,0.0,30.0
+JM-00017,2026-09-08,COD,8784.95,Lagos Mainland,Urban,False,False,Courier A,1,Incorrect/incomplete address,Failed,2166.82,0.0,30.0
+JM-00018,2026-10-26,COD,69690.34,Abuja,Urban,True,False,Courier D,1,Customer unavailable,Delivered,1040.61,0.0,0.0
+JM-00019,2026-11-22,Prepaid,63198.53,Ibadan,Urban,True,True,Courier B,1,None,Delivered,1136.35,0.0,30.0
+JM-00020,2026-01-29,COD,21236.17,Kano,Urban,True,True,Courier A,1,None,Delivered,949.01,0.0,80.0
+JM-00021,2026-08-11,Prepaid,15319.36,Lagos Island,Urban,True,True,Courier C,1,Customer refusal,Customer refused,747.23,0.0,50.0
+JM-00022,2026-05-25,COD,23573.24,Kano,Urban,True,False,Courier C,1,None,Delivered,2191.05,0.0,50.0
+JM-00023,2026-06-27,COD,12748.73,Lagos Island,Urban,True,True,Courier B,1,None,Delivered,1483.89,0.0,0.0
+JM-00024,2026-11-18,COD,5894.08,Abuja,Urban,True,True,Courier B,1,None,Delivered,826.46,0.0,0.0
+JM-00025,2026-11-05,COD,80541.13,Ibadan,Urban,True,True,Courier E,1,None,Delivered,919.43,0.0,50.0
+JM-00026,2026-09-04,COD,14523.23,Lagos Island,Urban,True,True,Courier A,1,None,Delivered,2317.15,0.0,120.0
+JM-00027,2026-05-20,COD,181781.9,Lagos Island,Urban,True,True,Courier E,1,Courier delay,Failed,2283.57,0.0,0.0
+JM-00028,2026-09-05,COD,44160.18,Peri-urban,Peri-urban,False,False,Courier A,1,Incorrect/incomplete address,Failed,1718.53,0.0,0.0
+JM-00029,2026-03-31,Prepaid,3213.15,Port Harcourt,Urban,True,True,Courier B,1,None,Delivered,1141.88,0.0,30.0
+JM-00030,2026-09-16,COD,21036.34,Abuja,Urban,True,True,Courier B,1,None,Delivered,1717.33,0.0,30.0
+JM-00031,2026-04-07,COD,40986.22,Peri-urban,Peri-urban,True,True,Courier A,1,None,Delivered,2335.37,0.0,120.0
+JM-00032,2026-05-17,COD,86291.35,Kano,Urban,True,False,Courier A,1,None,Delivered,2186.99,0.0,50.0
+JM-00033,2026-07-26,Prepaid,22574.73,Other urban,Urban,True,True,Courier C,1,None,Delivered,1585.37,0.0,80.0
+JM-00034,2026-09-02,Prepaid,74024.93,Other urban,Urban,True,False,Courier C,1,Customer unavailable,Failed,2171.21,0.0,50.0
+JM-00035,2026-05-03,COD,26229.99,Kano,Urban,True,True,Courier D,1,None,Delivered,2478.64,0.0,50.0
+JM-00036,2026-10-11,Prepaid,12610.8,Abuja,Urban,False,True,Courier C,1,Unable to locate address,Failed,925.11,0.0,120.0
+JM-00037,2026-01-05,COD,4901.8,Peri-urban,Peri-urban,True,True,Courier C,1,None,Delivered,1571.24,0.0,30.0
+JM-00038,2026-01-15,Prepaid,27097.74,Lagos Mainland,Urban,True,False,Courier C,1,None,Delivered,2598.3,0.0,0.0
+JM-00039,2026-03-22,COD,38952.56,Kano,Urban,True,True,Courier B,1,None,Delivered,2430.21,0.0,30.0
+JM-00040,2026-08-13,COD,41033.3,Lagos Island,Urban,True,False,Courier D,1,None,Delivered,2462.81,0.0,120.0
+JM-00041,2026-02-11,Prepaid,59621.09,Other urban,Urban,True,True,Courier A,1,None,Delivered,2317.15,0.0,50.0
+JM-00042,2026-03-15,COD,16839.58,Enugu,Urban,True,False,Courier A,1,Customer unavailable,Failed,2048.2,0.0,120.0
+JM-00043,2026-09-20,COD,14758.51,Lagos Mainland,Urban,False,True,Courier C,2,Recovered after redelivery,Delivered,1798.23,944.81,30.0
+JM-00044,2026-07-25,COD,19963.22,Rural,Rural,True,True,Courier D,1,Courier delay,Failed,1860.88,0.0,50.0
+JM-00045,2026-04-17,COD,11789.6,Kano,Urban,True,True,Courier D,1,Courier delay,Failed,1787.67,0.0,30.0
+JM-00046,2026-06-26,COD,25311.0,Enugu,Urban,True,True,Courier C,1,None,Delivered,1674.2,0.0,30.0
+JM-00047,2026-09-25,Prepaid,34049.92,Enugu,Urban,True,True,Courier B,1,None,Delivered,920.13,0.0,0.0
+JM-00048,2026-05-27,COD,17770.83,Peri-urban,Peri-urban,True,True,Courier A,1,None,Delivered,2327.44,0.0,120.0
+JM-00049,2026-11-18,COD,12840.89,Abuja,Urban,True,True,Courier C,1,None,Delivered,2006.56,0.0,0.0
+JM-00050,2026-11-05,COD,20649.05,Abuja,Urban,True,True,Courier D,1,Courier delay,Delivered,1756.34,0.0,120.0
+JM-00051,2026-01-27,Prepaid,19081.83,Other urban,Urban,True,True,Courier B,1,None,Delivered,986.28,0.0,30.0
+JM-00052,2026-04-01,COD,6806.82,Peri-urban,Peri-urban,True,True,Courier A,1,None,Delivered,2302.82,0.0,30.0
+JM-00053,2026-05-03,COD,18214.38,Kano,Urban,True,True,Courier D,1,None,Delivered,1616.89,0.0,50.0
+JM-00054,2026-06-23,COD,17495.3,Peri-urban,Peri-urban,True,False,Courier D,1,None,Delivered,1457.25,0.0,0.0
+JM-00055,2026-01-09,COD,12404.92,Peri-urban,Peri-urban,True,True,Courier B,1,None,Delivered,1837.11,0.0,50.0
+JM-00056,2026-04-06,Prepaid,25396.9,Lagos Mainland,Urban,False,True,Courier A,1,Unable to locate address,Failed,2185.81,0.0,120.0
+JM-00057,2026-08-08,COD,98515.82,Peri-urban,Peri-urban,True,True,Courier E,1,None,Delivered,2094.13,0.0,120.0
+JM-00058,2026-03-23,COD,8427.02,Abuja,Urban,True,True,Courier D,1,Customer refusal,Customer refused,2208.0,0.0,50.0
+JM-00059,2026-01-13,COD,13664.25,Lagos Island,Urban,False,False,Courier B,1,Incorrect/incomplete address,Failed,2055.19,0.0,80.0
+JM-00060,2026-11-15,Prepaid,37622.78,Peri-urban,Peri-urban,True,True,Courier D,1,None,Delivered,1986.85,0.0,50.0
+JM-00061,2026-10-13,COD,16175.79,Lagos Island,Urban,True,True,Courier C,1,None,Delivered,1821.61,0.0,50.0
+JM-00062,2026-08-02,Prepaid,9556.33,Lagos Mainland,Urban,True,True,Courier B,1,Customer refusal,Customer refused,1475.09,0.0,30.0
+JM-00063,2026-06-16,COD,6014.91,Lagos Mainland,Urban,True,False,Courier B,1,None,Delivered,1083.76,0.0,50.0
+JM-00064,2026-04-27,COD,54687.43,Port Harcourt,Urban,True,False,Courier A,1,None,Delivered,1146.68,0.0,120.0
+JM-00065,2026-08-07,Prepaid,14882.79,Abuja,Urban,True,True,Courier D,1,None,Delivered,995.34,0.0,30.0
+JM-00066,2026-03-27,COD,29459.67,Lagos Mainland,Urban,True,True,Courier E,1,None,Delivered,2414.85,0.0,120.0
+JM-00067,2026-11-17,COD,39858.91,Other urban,Urban,True,True,Courier B,1,None,Delivered,2523.57,0.0,80.0
+JM-00068,2026-09-18,COD,10692.21,Lagos Island,Urban,True,True,Courier A,1,Customer unavailable,Failed,2026.56,0.0,0.0
+JM-00069,2026-02-07,COD,18654.6,Lagos Mainland,Urban,True,True,Courier B,1,Customer unavailable,Failed,1332.88,0.0,50.0
+JM-00070,2026-09-07,Prepaid,20493.56,Other urban,Urban,True,True,Courier C,1,None,Delivered,2467.73,0.0,30.0
+JM-00071,2026-02-16,COD,30818.19,Lagos Island,Urban,True,True,Courier B,1,Customer unavailable,Failed,910.2,0.0,80.0
+JM-00072,2026-10-28,COD,10244.87,Lagos Mainland,Urban,True,True,Courier D,1,None,Delivered,2325.43,0.0,80.0
+JM-00073,2026-05-02,Prepaid,10287.65,Lagos Mainland,Urban,True,False,Courier A,1,None,Delivered,1841.39,0.0,30.0
+JM-00074,2026-10-11,COD,35513.91,Abuja,Urban,True,True,Courier B,1,Courier delay,Delivered,2103.3,0.0,80.0
+JM-00075,2026-08-21,Prepaid,60655.7,Abuja,Urban,True,True,Courier D,1,Customer refusal,Customer refused,707.61,0.0,120.0
+JM-00076,2026-05-30,COD,22216.36,Rural,Rural,False,False,Courier A,1,Incorrect/incomplete address,Failed,1260.03,0.0,50.0
+JM-00077,2026-10-20,Prepaid,20090.18,Kano,Urban,True,True,Courier E,1,None,Delivered,1452.72,0.0,80.0
+JM-00078,2026-05-24,COD,19946.89,Enugu,Urban,False,True,Courier D,1,Unable to locate address,Failed,878.74,0.0,50.0
+JM-00079,2026-03-01,COD,26451.77,Peri-urban,Peri-urban,True,False,Courier B,1,Customer refusal,Customer refused,1103.08,0.0,30.0
+JM-00080,2026-05-29,Prepaid,22543.18,Enugu,Urban,True,True,Courier C,1,None,Delivered,2417.55,0.0,0.0
+JM-00081,2026-01-08,Prepaid,17245.45,Peri-urban,Peri-urban,True,True,Courier C,1,None,Delivered,2386.39,0.0,80.0
+JM-00082,2026-04-24,COD,41708.67,Abuja,Urban,True,True,Courier B,1,None,Delivered,1448.8,0.0,30.0
+JM-00083,2026-03-23,COD,30294.59,Lagos Mainland,Urban,True,False,Courier D,1,Courier delay,Delivered,1228.42,0.0,50.0
+JM-00084,2026-08-14,COD,14204.93,Lagos Mainland,Urban,True,True,Courier B,1,None,Delivered,910.31,0.0,50.0
+JM-00085,2026-11-26,COD,20382.56,Lagos Mainland,Urban,True,False,Courier A,1,None,Delivered,961.81,0.0,120.0
+JM-00086,2026-02-05,COD,6136.47,Ibadan,Urban,True,True,Courier B,1,None,Delivered,1810.03,0.0,120.0
+JM-00087,2026-09-16,COD,6962.32,Enugu,Urban,True,True,Courier A,1,None,Delivered,2402.63,0.0,80.0
+JM-00088,2026-07-12,Prepaid,12533.79,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,1344.71,0.0,120.0
+JM-00089,2026-10-25,COD,5374.39,Ibadan,Urban,True,False,Courier A,1,None,Delivered,1706.52,0.0,30.0
+JM-00090,2026-02-25,COD,22126.09,Abuja,Urban,False,True,Courier C,1,Incorrect/incomplete address,Failed,757.1,0.0,30.0
+JM-00091,2026-05-15,Prepaid,42821.49,Lagos Island,Urban,True,True,Courier E,1,Customer refusal,Customer refused,2254.78,0.0,120.0
+JM-00092,2026-01-19,COD,31512.73,Port Harcourt,Urban,True,True,Courier D,1,None,Delivered,2207.91,0.0,80.0
+JM-00093,2026-11-29,Prepaid,10386.29,Lagos Mainland,Urban,True,True,Courier C,1,Customer unavailable,Failed,989.42,0.0,80.0
+JM-00094,2026-07-25,Prepaid,10406.81,Abuja,Urban,True,True,Courier D,1,None,Delivered,1351.16,0.0,120.0
+JM-00095,2026-10-26,COD,29166.9,Lagos Mainland,Urban,True,True,Courier B,1,None,Delivered,1953.99,0.0,0.0
+JM-00096,2026-04-21,COD,59048.0,Rural,Rural,True,True,Courier B,1,None,Delivered,1929.44,0.0,50.0
+JM-00097,2026-08-12,COD,35434.2,Abuja,Urban,True,True,Courier B,1,None,Delivered,1320.44,0.0,120.0
+JM-00098,2026-04-05,Prepaid,10058.94,Other urban,Urban,True,True,Courier A,1,None,Delivered,2429.62,0.0,80.0
+JM-00099,2026-03-27,COD,4532.53,Lagos Mainland,Urban,False,True,Courier D,1,Unable to locate address,Failed,2002.31,0.0,50.0
+JM-00100,2026-08-25,Prepaid,46147.69,Abuja,Urban,True,False,Courier A,1,None,Delivered,1901.18,0.0,50.0
+JM-00101,2026-11-24,COD,14716.92,Abuja,Urban,False,False,Courier E,1,Unable to locate address,Failed,1567.26,0.0,80.0
+JM-00102,2026-07-11,COD,24070.95,Kano,Urban,True,True,Courier B,1,None,Delivered,714.26,0.0,0.0
+JM-00103,2026-02-08,Prepaid,65110.72,Abuja,Urban,True,True,Courier D,1,None,Delivered,992.53,0.0,0.0
+JM-00104,2026-03-16,Prepaid,64632.66,Kano,Urban,True,True,Courier C,1,None,Delivered,912.51,0.0,80.0
+JM-00105,2026-08-18,COD,17898.55,Other urban,Urban,True,True,Courier B,1,Customer refusal,Customer refused,1681.27,0.0,0.0
+JM-00106,2026-10-31,Prepaid,55908.4,Enugu,Urban,True,True,Courier A,2,Courier delay,Failed,1491.67,623.31,120.0
+JM-00107,2026-10-22,Prepaid,9281.82,Other urban,Urban,True,True,Courier C,1,Courier delay,Failed,800.33,0.0,30.0
+JM-00108,2026-03-31,Prepaid,19184.7,Abuja,Urban,True,False,Courier A,1,Customer unavailable,Delivered,1723.99,0.0,120.0
+JM-00109,2026-09-10,COD,19463.51,Other urban,Urban,True,True,Courier B,1,None,Delivered,1399.02,0.0,50.0
+JM-00110,2026-08-23,Prepaid,36959.51,Lagos Mainland,Urban,True,True,Courier B,1,None,Delivered,960.7,0.0,120.0
+JM-00111,2026-10-20,COD,23931.71,Kano,Urban,True,False,Courier E,1,Customer unavailable,Failed,2095.98,0.0,0.0
+JM-00112,2026-04-07,Prepaid,85076.53,Ibadan,Urban,True,True,Courier C,1,None,Delivered,2140.03,0.0,50.0
+JM-00113,2026-04-16,COD,24623.84,Other urban,Urban,True,True,Courier A,1,None,Delivered,702.03,0.0,0.0
+JM-00114,2026-06-08,COD,34881.92,Peri-urban,Peri-urban,False,True,Courier B,1,Incorrect/incomplete address,Failed,1071.42,0.0,50.0
+JM-00115,2026-03-01,COD,9959.57,Kano,Urban,True,True,Courier C,1,None,Delivered,1385.44,0.0,30.0
+JM-00116,2026-06-04,COD,42833.22,Abuja,Urban,True,False,Courier A,1,Customer unavailable,Failed,931.74,0.0,80.0
+JM-00117,2026-01-15,Prepaid,57984.03,Peri-urban,Peri-urban,True,False,Courier C,1,Customer refusal,Customer refused,1796.04,0.0,120.0
+JM-00118,2026-06-07,Prepaid,9062.53,Lagos Mainland,Urban,True,False,Courier E,1,None,Delivered,1310.06,0.0,0.0
+JM-00119,2026-05-17,COD,57396.33,Lagos Mainland,Urban,True,True,Courier D,1,Customer refusal,Customer refused,2472.28,0.0,80.0
+JM-00120,2026-01-24,COD,68706.18,Abuja,Urban,True,True,Courier B,1,None,Delivered,879.82,0.0,30.0
+JM-00121,2026-09-11,Prepaid,23695.97,Lagos Mainland,Urban,True,True,Courier D,1,Customer refusal,Customer refused,1835.05,0.0,0.0
+JM-00122,2026-01-28,Prepaid,16627.14,Lagos Island,Urban,False,True,Courier D,1,Incorrect/incomplete address,Failed,2112.57,0.0,0.0
+JM-00123,2026-04-21,COD,40009.77,Peri-urban,Peri-urban,True,True,Courier E,1,None,Delivered,1213.65,0.0,80.0
+JM-00124,2026-02-09,COD,26721.68,Other urban,Urban,False,False,Courier A,2,Recovered after redelivery,Delivered,2240.83,759.5,0.0
+JM-00125,2026-05-20,Prepaid,10432.55,Ibadan,Urban,True,True,Courier A,1,None,Delivered,1240.35,0.0,80.0
+JM-00126,2026-09-22,COD,29203.19,Peri-urban,Peri-urban,True,True,Courier B,1,None,Delivered,776.18,0.0,80.0
+JM-00127,2026-04-26,COD,6689.72,Port Harcourt,Urban,True,True,Courier C,2,Courier delay,Failed,853.4,903.92,120.0
+JM-00128,2026-03-10,COD,30358.97,Kano,Urban,True,True,Courier E,1,None,Delivered,1273.35,0.0,80.0
+JM-00129,2026-01-21,COD,33580.63,Peri-urban,Peri-urban,False,True,Courier B,2,Incorrect/incomplete address,Failed,1454.74,728.26,120.0
+JM-00130,2026-07-01,COD,16568.11,Rural,Rural,True,False,Courier A,1,Courier delay,Delivered,2554.21,0.0,120.0
+JM-00131,2026-07-02,Prepaid,21628.71,Peri-urban,Peri-urban,False,True,Courier B,1,Unable to locate address,Failed,1567.17,0.0,120.0
+JM-00132,2026-01-30,COD,56194.17,Abuja,Urban,True,True,Courier B,1,None,Delivered,999.29,0.0,0.0
+JM-00133,2026-11-24,Prepaid,34613.16,Lagos Mainland,Urban,True,False,Courier E,1,Customer unavailable,Failed,1070.74,0.0,0.0
+JM-00134,2026-02-12,COD,21881.66,Peri-urban,Peri-urban,True,False,Courier C,1,Customer refusal,Customer refused,872.1,0.0,30.0
+JM-00135,2026-07-01,COD,45631.53,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,1978.42,0.0,0.0
+JM-00136,2026-11-10,Prepaid,38527.37,Lagos Mainland,Urban,False,True,Courier C,1,Incorrect/incomplete address,Failed,2590.15,0.0,50.0
+JM-00137,2026-03-18,COD,13380.19,Port Harcourt,Urban,True,True,Courier B,1,Customer unavailable,Delivered,1591.11,0.0,50.0
+JM-00138,2026-09-16,COD,32287.12,Port Harcourt,Urban,True,True,Courier E,1,None,Delivered,1360.58,0.0,80.0
+JM-00139,2026-09-30,COD,12791.57,Kano,Urban,True,True,Courier D,1,None,Delivered,1109.44,0.0,50.0
+JM-00140,2026-09-26,COD,21805.95,Lagos Mainland,Urban,True,False,Courier D,1,Customer unavailable,Delivered,1075.57,0.0,0.0
+JM-00141,2026-02-28,COD,24003.1,Lagos Mainland,Urban,True,True,Courier E,1,None,Delivered,1219.52,0.0,30.0
+JM-00142,2026-03-11,COD,9859.83,Lagos Island,Urban,True,True,Courier B,1,None,Delivered,2259.06,0.0,50.0
+JM-00143,2026-03-22,COD,28218.06,Lagos Mainland,Urban,True,True,Courier D,1,None,Delivered,948.69,0.0,0.0
+JM-00144,2026-07-28,COD,6237.0,Lagos Mainland,Urban,True,False,Courier C,1,None,Delivered,1865.68,0.0,120.0
+JM-00145,2026-01-06,Prepaid,16020.96,Peri-urban,Peri-urban,True,True,Courier D,1,None,Delivered,1779.52,0.0,80.0
+JM-00146,2026-02-23,COD,10726.03,Other urban,Urban,True,False,Courier C,1,None,Delivered,1463.16,0.0,30.0
+JM-00147,2026-04-10,COD,18444.21,Lagos Mainland,Urban,True,True,Courier D,2,Recovered after redelivery,Delivered,2284.83,929.13,80.0
+JM-00148,2026-04-25,Prepaid,19744.74,Lagos Mainland,Urban,False,True,Courier A,1,Incorrect/incomplete address,Failed,1202.74,0.0,120.0
+JM-00149,2026-05-07,COD,22445.52,Abuja,Urban,True,True,Courier C,1,None,Delivered,1785.22,0.0,30.0
+JM-00150,2026-03-21,COD,19638.17,Lagos Island,Urban,True,True,Courier E,1,None,Delivered,1071.44,0.0,0.0
+JM-00151,2026-11-26,COD,7650.47,Abuja,Urban,True,True,Courier A,1,Customer refusal,Customer refused,1167.16,0.0,120.0
+JM-00152,2026-03-12,COD,56863.27,Other urban,Urban,True,True,Courier D,1,None,Delivered,2225.17,0.0,120.0
+JM-00153,2026-05-15,COD,21334.19,Lagos Mainland,Urban,True,False,Courier C,1,None,Delivered,766.72,0.0,0.0
+JM-00154,2026-02-03,Prepaid,53190.23,Kano,Urban,False,False,Courier A,2,Recovered after redelivery,Delivered,2143.94,459.05,80.0
+JM-00155,2026-06-26,Prepaid,5861.05,Other urban,Urban,True,False,Courier A,1,None,Delivered,1246.92,0.0,50.0
+JM-00156,2026-09-17,COD,20143.23,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,1988.15,0.0,80.0
+JM-00157,2026-11-04,COD,29476.71,Port Harcourt,Urban,False,True,Courier E,1,Incorrect/incomplete address,Failed,2574.59,0.0,30.0
+JM-00158,2026-03-25,Prepaid,27213.46,Abuja,Urban,True,True,Courier A,1,None,Delivered,1340.03,0.0,80.0
+JM-00159,2026-08-27,COD,12778.11,Ibadan,Urban,True,True,Courier E,1,None,Delivered,1361.72,0.0,120.0
+JM-00160,2026-09-04,COD,42395.29,Lagos Island,Urban,True,True,Courier E,1,None,Delivered,1110.26,0.0,120.0
+JM-00161,2026-11-18,Prepaid,130738.56,Ibadan,Urban,True,True,Courier B,1,None,Delivered,1710.06,0.0,0.0
+JM-00162,2026-03-30,COD,47509.8,Port Harcourt,Urban,True,False,Courier C,1,None,Delivered,2415.5,0.0,120.0
+JM-00163,2026-02-10,COD,34707.75,Peri-urban,Peri-urban,True,True,Courier A,1,Courier delay,Failed,2271.78,0.0,80.0
+JM-00164,2026-02-26,COD,20575.3,Other urban,Urban,True,True,Courier C,1,None,Delivered,1022.46,0.0,50.0
+JM-00165,2026-04-21,COD,16457.31,Other urban,Urban,True,False,Courier D,1,None,Delivered,2153.55,0.0,30.0
+JM-00166,2026-05-30,Prepaid,13846.53,Lagos Mainland,Urban,True,True,Courier B,1,None,Delivered,1884.74,0.0,80.0
+JM-00167,2026-05-30,Prepaid,12293.13,Lagos Mainland,Urban,True,True,Courier D,1,Customer unavailable,Failed,2111.52,0.0,80.0
+JM-00168,2026-11-18,COD,23248.9,Other urban,Urban,True,True,Courier B,1,None,Delivered,1843.79,0.0,50.0
+JM-00169,2026-06-15,COD,23660.9,Enugu,Urban,True,False,Courier B,1,None,Delivered,1043.68,0.0,50.0
+JM-00170,2026-05-15,COD,27048.36,Lagos Island,Urban,True,True,Courier B,2,Recovered after redelivery,Delivered,1319.85,895.33,80.0
+JM-00171,2026-09-11,Prepaid,5215.1,Abuja,Urban,True,True,Courier A,1,None,Delivered,1245.1,0.0,30.0
+JM-00172,2026-05-08,COD,36252.56,Lagos Mainland,Urban,False,True,Courier B,1,Unable to locate address,Failed,2282.39,0.0,50.0
+JM-00173,2026-09-25,COD,70906.13,Lagos Mainland,Urban,False,False,Courier C,1,Incorrect/incomplete address,Failed,1660.46,0.0,50.0
+JM-00174,2026-01-19,Prepaid,11209.1,Abuja,Urban,True,True,Courier D,1,None,Delivered,2142.75,0.0,30.0
+JM-00175,2026-04-03,COD,36171.75,Ibadan,Urban,True,True,Courier E,1,Courier delay,Failed,2312.71,0.0,0.0
+JM-00176,2026-08-17,COD,9764.83,Ibadan,Urban,True,False,Courier A,2,Customer unavailable,Failed,1085.3,910.99,0.0
+JM-00177,2026-06-09,COD,9913.43,Enugu,Urban,True,True,Courier E,1,None,Delivered,1369.2,0.0,50.0
+JM-00178,2026-10-17,COD,26904.59,Lagos Island,Urban,True,True,Courier D,1,None,Delivered,1846.47,0.0,50.0
+JM-00179,2026-03-01,COD,14239.92,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,2466.19,0.0,50.0
+JM-00180,2026-09-22,Prepaid,22567.76,Peri-urban,Peri-urban,True,False,Courier A,1,None,Delivered,2314.6,0.0,0.0
+JM-00181,2026-09-05,COD,13876.66,Kano,Urban,True,True,Courier D,1,Courier delay,Delivered,1597.69,0.0,80.0
+JM-00182,2026-06-24,Prepaid,10271.02,Abuja,Urban,True,True,Courier C,1,Customer refusal,Customer refused,1108.96,0.0,80.0
+JM-00183,2026-11-07,COD,9214.64,Peri-urban,Peri-urban,True,True,Courier C,1,Customer refusal,Customer refused,986.14,0.0,50.0
+JM-00184,2026-09-02,COD,11459.66,Kano,Urban,True,True,Courier A,1,None,Delivered,2301.19,0.0,50.0
+JM-00185,2026-06-13,Prepaid,17769.26,Port Harcourt,Urban,True,False,Courier D,1,Courier delay,Delivered,790.01,0.0,50.0
+JM-00186,2026-09-12,COD,40030.94,Lagos Mainland,Urban,True,True,Courier B,1,Courier delay,Failed,726.18,0.0,0.0
+JM-00187,2026-06-27,COD,25033.47,Lagos Mainland,Urban,True,True,Courier E,1,Customer unavailable,Failed,1500.43,0.0,80.0
+JM-00188,2026-04-01,Prepaid,26206.04,Other urban,Urban,True,True,Courier A,1,None,Delivered,2563.91,0.0,120.0
+JM-00189,2026-11-27,COD,30500.77,Lagos Island,Urban,True,True,Courier A,1,Courier delay,Delivered,1315.41,0.0,0.0
+JM-00190,2026-11-27,COD,21858.67,Rural,Rural,False,True,Courier C,2,Incorrect/incomplete address,Failed,1191.79,778.86,120.0
+JM-00191,2026-06-27,COD,33653.25,Peri-urban,Peri-urban,False,True,Courier B,1,Incorrect/incomplete address,Failed,1444.49,0.0,50.0
+JM-00192,2026-08-07,COD,10453.86,Enugu,Urban,True,True,Courier B,1,None,Delivered,2319.98,0.0,30.0
+JM-00193,2026-06-15,COD,23782.2,Ibadan,Urban,True,True,Courier C,1,None,Delivered,948.43,0.0,30.0
+JM-00194,2026-09-19,COD,14016.08,Peri-urban,Peri-urban,True,False,Courier E,1,Customer unavailable,Failed,1864.91,0.0,0.0
+JM-00195,2026-03-22,Prepaid,19015.25,Lagos Island,Urban,True,True,Courier D,1,Customer unavailable,Failed,1419.38,0.0,50.0
+JM-00196,2026-01-16,COD,29895.04,Abuja,Urban,True,True,Courier B,1,Customer refusal,Customer refused,1710.47,0.0,50.0
+JM-00197,2026-05-26,Prepaid,25497.3,Abuja,Urban,True,False,Courier A,1,None,Delivered,2465.56,0.0,50.0
+JM-00198,2026-06-24,Prepaid,6088.37,Rural,Rural,True,True,Courier A,1,None,Delivered,885.98,0.0,120.0
+JM-00199,2026-05-12,COD,31960.54,Lagos Mainland,Urban,True,True,Courier E,1,None,Delivered,2398.11,0.0,120.0
+JM-00200,2026-07-04,COD,12005.92,Abuja,Urban,True,True,Courier C,1,None,Delivered,2265.43,0.0,50.0
+JM-00201,2026-02-17,Prepaid,16588.59,Lagos Mainland,Urban,False,False,Courier A,1,Unable to locate address,Failed,1200.55,0.0,0.0
+JM-00202,2026-01-24,COD,12840.88,Lagos Island,Urban,True,True,Courier E,1,Customer unavailable,Failed,925.49,0.0,80.0
+JM-00203,2026-08-29,Prepaid,34569.24,Peri-urban,Peri-urban,True,True,Courier B,1,None,Delivered,2599.55,0.0,80.0
+JM-00204,2026-04-20,COD,34673.99,Peri-urban,Peri-urban,True,True,Courier C,1,None,Delivered,1559.66,0.0,30.0
+JM-00205,2026-01-23,COD,28318.82,Abuja,Urban,True,True,Courier D,1,Courier delay,Failed,878.64,0.0,80.0
+JM-00206,2026-06-07,Prepaid,20103.44,Other urban,Urban,True,True,Courier E,1,None,Delivered,1183.64,0.0,30.0
+JM-00207,2026-04-26,COD,19240.44,Abuja,Urban,True,True,Courier B,1,None,Delivered,1816.29,0.0,30.0
+JM-00208,2026-01-07,Prepaid,30584.29,Port Harcourt,Urban,True,True,Courier E,1,None,Delivered,1767.82,0.0,0.0
+JM-00209,2026-07-30,Prepaid,20464.46,Lagos Island,Urban,True,False,Courier C,1,None,Delivered,2351.2,0.0,0.0
+JM-00210,2026-04-14,COD,113481.81,Ibadan,Urban,True,True,Courier A,1,None,Delivered,877.81,0.0,30.0
+JM-00211,2026-08-26,Prepaid,11193.85,Peri-urban,Peri-urban,True,False,Courier A,1,None,Delivered,775.09,0.0,0.0
+JM-00212,2026-09-21,COD,52799.35,Lagos Island,Urban,False,True,Courier D,1,Incorrect/incomplete address,Failed,1519.19,0.0,50.0
+JM-00213,2026-03-02,Prepaid,3703.49,Ibadan,Urban,True,True,Courier A,1,None,Delivered,2151.74,0.0,120.0
+JM-00214,2026-02-10,COD,9722.17,Peri-urban,Peri-urban,True,True,Courier C,1,None,Delivered,1789.92,0.0,0.0
+JM-00215,2026-05-24,COD,22248.21,Port Harcourt,Urban,True,True,Courier D,1,None,Delivered,1778.72,0.0,80.0
+JM-00216,2026-01-26,COD,54286.21,Lagos Mainland,Urban,True,True,Courier A,1,Courier delay,Delivered,745.14,0.0,0.0
+JM-00217,2026-09-24,Prepaid,2773.86,Lagos Island,Urban,True,True,Courier B,1,Customer refusal,Customer refused,985.25,0.0,50.0
+JM-00218,2026-04-28,COD,22970.23,Lagos Island,Urban,True,True,Courier E,1,None,Delivered,1578.23,0.0,50.0
+JM-00219,2026-10-20,COD,22220.87,Abuja,Urban,True,True,Courier E,1,None,Delivered,2310.57,0.0,0.0
+JM-00220,2026-04-25,COD,15234.9,Lagos Mainland,Urban,True,False,Courier B,1,Courier delay,Failed,1382.49,0.0,80.0
+JM-00221,2026-02-11,COD,10642.92,Lagos Island,Urban,True,True,Courier C,1,None,Delivered,2130.84,0.0,50.0
+JM-00222,2026-06-17,COD,24650.71,Other urban,Urban,True,True,Courier E,1,Customer refusal,Customer refused,1721.13,0.0,50.0
+JM-00223,2026-11-09,COD,50998.31,Port Harcourt,Urban,True,True,Courier E,1,None,Delivered,884.18,0.0,0.0
+JM-00224,2026-06-06,COD,13039.44,Enugu,Urban,True,True,Courier E,1,None,Delivered,2024.82,0.0,30.0
+JM-00225,2026-12-01,COD,36366.98,Rural,Rural,True,True,Courier B,1,None,Delivered,1614.61,0.0,120.0
+JM-00226,2026-09-25,COD,13586.66,Lagos Island,Urban,True,True,Courier C,1,None,Delivered,1721.26,0.0,80.0
+JM-00227,2026-08-16,COD,27393.19,Ibadan,Urban,True,False,Courier C,1,Courier delay,Failed,2272.14,0.0,30.0
+JM-00228,2026-09-20,COD,34967.58,Ibadan,Urban,True,True,Courier C,1,None,Delivered,1066.75,0.0,0.0
+JM-00229,2026-04-24,Prepaid,21750.07,Abuja,Urban,True,True,Courier B,1,None,Delivered,2225.14,0.0,50.0
+JM-00230,2026-08-04,Prepaid,27100.59,Ibadan,Urban,True,False,Courier A,1,None,Delivered,2256.96,0.0,30.0
+JM-00231,2026-04-03,COD,15622.05,Port Harcourt,Urban,False,False,Courier D,1,Unable to locate address,Failed,1920.4,0.0,120.0
+JM-00232,2026-04-28,COD,5232.02,Abuja,Urban,True,False,Courier C,1,Customer unavailable,Failed,1770.3,0.0,0.0
+JM-00233,2026-10-30,COD,15587.59,Abuja,Urban,True,False,Courier A,1,None,Delivered,1914.5,0.0,50.0
+JM-00234,2026-06-24,Prepaid,11373.84,Lagos Island,Urban,True,True,Courier D,1,Courier delay,Failed,1174.67,0.0,30.0
+JM-00235,2026-04-09,COD,40598.53,Port Harcourt,Urban,True,True,Courier E,1,None,Delivered,2505.0,0.0,30.0
+JM-00236,2026-03-25,COD,26547.35,Enugu,Urban,True,True,Courier B,1,None,Delivered,1847.49,0.0,50.0
+JM-00237,2026-01-06,COD,79227.26,Abuja,Urban,True,False,Courier B,1,None,Delivered,1735.89,0.0,0.0
+JM-00238,2026-03-10,Prepaid,18763.19,Enugu,Urban,True,True,Courier D,1,Customer unavailable,Failed,1557.07,0.0,0.0
+JM-00239,2026-04-09,Prepaid,24566.43,Abuja,Urban,True,True,Courier E,2,Customer unavailable,Failed,1481.29,917.29,50.0
+JM-00240,2026-11-05,COD,17432.32,Other urban,Urban,True,True,Courier C,1,None,Delivered,1636.39,0.0,120.0
+JM-00241,2026-10-03,COD,4562.36,Other urban,Urban,True,False,Courier C,1,Customer refusal,Customer refused,1133.84,0.0,50.0
+JM-00242,2026-08-23,COD,30627.0,Ibadan,Urban,True,True,Courier E,2,Customer unavailable,Failed,1514.33,744.74,50.0
+JM-00243,2026-07-12,Prepaid,10474.2,Lagos Mainland,Urban,True,True,Courier E,1,None,Delivered,2085.88,0.0,120.0
+JM-00244,2026-03-11,Prepaid,111189.84,Kano,Urban,True,False,Courier D,1,Customer refusal,Customer refused,1774.39,0.0,30.0
+JM-00245,2026-03-24,COD,63480.48,Lagos Island,Urban,True,True,Courier C,1,None,Delivered,833.22,0.0,80.0
+JM-00246,2026-09-20,COD,14013.36,Port Harcourt,Urban,True,True,Courier C,1,None,Delivered,2116.73,0.0,120.0
+JM-00247,2026-04-06,Prepaid,69774.1,Abuja,Urban,True,True,Courier D,1,None,Delivered,1184.74,0.0,50.0
+JM-00248,2026-11-10,COD,22114.57,Rural,Rural,False,False,Courier C,1,Incorrect/incomplete address,Failed,2008.63,0.0,120.0
+JM-00249,2026-10-26,COD,10646.12,Ibadan,Urban,True,True,Courier C,1,None,Delivered,2546.79,0.0,0.0
+JM-00250,2026-11-06,COD,57811.48,Lagos Mainland,Urban,True,True,Courier B,1,Customer unavailable,Failed,1375.03,0.0,120.0
+JM-00251,2026-05-12,COD,7543.1,Abuja,Urban,True,True,Courier A,1,Customer unavailable,Failed,1334.78,0.0,50.0
+JM-00252,2026-10-16,COD,28972.88,Port Harcourt,Urban,True,True,Courier B,1,Courier delay,Failed,2187.25,0.0,30.0
+JM-00253,2026-08-31,COD,5899.62,Lagos Mainland,Urban,True,True,Courier A,1,Customer unavailable,Delivered,2215.28,0.0,120.0
+JM-00254,2026-07-18,COD,24568.56,Enugu,Urban,True,False,Courier E,1,None,Delivered,1546.0,0.0,120.0
+JM-00255,2026-10-25,Prepaid,2575.66,Kano,Urban,True,False,Courier B,1,Courier delay,Failed,1676.69,0.0,0.0
+JM-00256,2026-08-28,COD,9754.4,Lagos Mainland,Urban,True,True,Courier B,1,None,Delivered,2476.42,0.0,50.0
+JM-00257,2026-10-11,Prepaid,8532.84,Abuja,Urban,True,False,Courier E,1,None,Delivered,1991.02,0.0,80.0
+JM-00258,2026-09-25,COD,11617.83,Rural,Rural,True,True,Courier D,1,None,Delivered,1014.93,0.0,0.0
+JM-00259,2026-07-07,Prepaid,10006.59,Lagos Island,Urban,True,True,Courier C,1,None,Delivered,2454.29,0.0,80.0
+JM-00260,2026-02-13,COD,13084.07,Kano,Urban,False,True,Courier B,1,Unable to locate address,Failed,1557.31,0.0,30.0
+JM-00261,2026-04-01,Prepaid,33946.17,Port Harcourt,Urban,True,True,Courier C,1,Customer unavailable,Delivered,1522.7,0.0,50.0
+JM-00262,2026-04-03,COD,32074.42,Lagos Mainland,Urban,True,True,Courier C,1,None,Delivered,2248.59,0.0,50.0
+JM-00263,2026-09-08,Prepaid,12217.84,Abuja,Urban,True,True,Courier A,1,None,Delivered,1303.67,0.0,50.0
+JM-00264,2026-05-26,COD,42434.13,Abuja,Urban,True,False,Courier A,1,Courier delay,Failed,925.12,0.0,30.0
+JM-00265,2026-02-24,COD,16068.54,Lagos Mainland,Urban,True,True,Courier A,1,Courier delay,Failed,1121.46,0.0,50.0
+JM-00266,2026-09-03,COD,22178.53,Rural,Rural,True,False,Courier A,1,Customer refusal,Customer refused,2551.55,0.0,0.0
+JM-00267,2026-02-19,COD,31886.91,Lagos Mainland,Urban,True,False,Courier B,1,None,Delivered,2539.02,0.0,50.0
+JM-00268,2026-10-03,COD,10057.29,Peri-urban,Peri-urban,True,True,Courier A,1,None,Delivered,2323.35,0.0,30.0
+JM-00269,2026-08-14,Prepaid,71792.3,Lagos Island,Urban,True,True,Courier A,1,Courier delay,Delivered,1817.48,0.0,50.0
+JM-00270,2026-08-27,COD,32292.94,Enugu,Urban,True,False,Courier B,1,None,Delivered,1164.79,0.0,0.0
+JM-00271,2026-04-06,Prepaid,8171.05,Lagos Island,Urban,True,True,Courier D,1,None,Delivered,2519.62,0.0,80.0
+JM-00272,2026-08-17,Prepaid,24495.45,Lagos Mainland,Urban,False,True,Courier E,1,Incorrect/incomplete address,Failed,2214.8,0.0,120.0
+JM-00273,2026-04-18,COD,45895.9,Rural,Rural,True,True,Courier B,1,None,Delivered,1591.35,0.0,0.0
+JM-00274,2026-02-28,Prepaid,22359.98,Lagos Island,Urban,True,True,Courier D,1,None,Delivered,1228.61,0.0,80.0
+JM-00275,2026-07-03,COD,86961.06,Lagos Island,Urban,True,True,Courier E,1,None,Delivered,2261.57,0.0,0.0
+JM-00276,2026-08-03,COD,7999.9,Ibadan,Urban,True,True,Courier B,1,Customer unavailable,Delivered,1165.22,0.0,50.0
+JM-00277,2026-01-27,COD,16302.26,Other urban,Urban,True,True,Courier B,1,None,Delivered,2147.94,0.0,50.0
+JM-00278,2026-07-18,Prepaid,52942.02,Lagos Mainland,Urban,True,True,Courier D,1,None,Delivered,1784.39,0.0,50.0
+JM-00279,2026-05-07,COD,25292.8,Abuja,Urban,True,True,Courier D,1,Customer unavailable,Failed,2572.19,0.0,0.0
+JM-00280,2026-05-11,COD,47621.53,Kano,Urban,True,True,Courier D,1,None,Delivered,2553.27,0.0,80.0
+JM-00281,2026-02-02,COD,13938.72,Port Harcourt,Urban,True,False,Courier C,1,None,Delivered,1641.52,0.0,50.0
+JM-00282,2026-01-24,COD,26016.52,Lagos Mainland,Urban,True,True,Courier D,1,None,Delivered,1478.43,0.0,50.0
+JM-00283,2026-10-01,Prepaid,40724.52,Lagos Mainland,Urban,True,False,Courier A,1,None,Delivered,1341.23,0.0,0.0
+JM-00284,2026-11-08,COD,38358.19,Ibadan,Urban,True,True,Courier D,1,None,Delivered,1561.87,0.0,30.0
+JM-00285,2026-01-16,Prepaid,4752.63,Ibadan,Urban,False,True,Courier E,1,Incorrect/incomplete address,Failed,2511.09,0.0,30.0
+JM-00286,2026-04-05,Prepaid,20437.45,Rural,Rural,True,True,Courier A,1,Customer refusal,Customer refused,1184.85,0.0,30.0
+JM-00287,2026-08-14,COD,56657.49,Enugu,Urban,True,True,Courier D,1,None,Delivered,1331.52,0.0,120.0
+JM-00288,2026-03-20,COD,10930.59,Port Harcourt,Urban,True,True,Courier B,1,None,Delivered,886.8,0.0,120.0
+JM-00289,2026-09-18,Prepaid,25576.48,Lagos Island,Urban,True,True,Courier A,1,None,Delivered,2592.43,0.0,0.0
+JM-00290,2026-09-28,COD,6779.62,Other urban,Urban,True,False,Courier A,1,Customer unavailable,Failed,1053.66,0.0,0.0
+JM-00291,2026-11-26,COD,14886.21,Abuja,Urban,False,True,Courier D,1,Unable to locate address,Failed,2012.23,0.0,30.0
+JM-00292,2026-02-12,COD,9411.35,Lagos Mainland,Urban,False,True,Courier A,1,Incorrect/incomplete address,Failed,1392.89,0.0,120.0
+JM-00293,2026-02-28,COD,38900.59,Lagos Island,Urban,True,True,Courier E,1,Courier delay,Delivered,2341.74,0.0,0.0
+JM-00294,2026-07-13,COD,19635.15,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,993.18,0.0,0.0
+JM-00295,2026-11-07,Prepaid,30021.48,Peri-urban,Peri-urban,False,True,Courier C,1,Incorrect/incomplete address,Failed,881.17,0.0,80.0
+JM-00296,2026-10-07,Prepaid,96678.56,Enugu,Urban,True,True,Courier B,1,Customer unavailable,Failed,2242.55,0.0,30.0
+JM-00297,2026-03-07,Prepaid,26353.65,Other urban,Urban,True,True,Courier C,1,None,Delivered,913.03,0.0,0.0
+JM-00298,2026-08-27,COD,21190.84,Lagos Island,Urban,False,True,Courier C,1,Unable to locate address,Failed,1269.86,0.0,120.0
+JM-00299,2026-06-08,COD,36918.16,Lagos Island,Urban,True,False,Courier B,1,None,Delivered,1629.05,0.0,80.0
+JM-00300,2026-10-09,COD,12912.61,Other urban,Urban,True,True,Courier A,1,Courier delay,Failed,1133.35,0.0,30.0
+JM-00301,2026-07-19,Prepaid,9086.58,Lagos Mainland,Urban,True,False,Courier B,1,None,Delivered,2257.64,0.0,0.0
+JM-00302,2026-01-11,COD,30385.6,Ibadan,Urban,True,True,Courier C,1,Customer unavailable,Failed,1500.0,0.0,80.0
+JM-00303,2026-06-14,COD,31249.12,Lagos Island,Urban,True,True,Courier C,1,None,Delivered,1644.26,0.0,120.0
+JM-00304,2026-06-07,Prepaid,11092.98,Lagos Island,Urban,True,False,Courier C,1,Customer unavailable,Failed,835.97,0.0,50.0
+JM-00305,2026-01-22,Prepaid,33168.15,Peri-urban,Peri-urban,True,True,Courier C,1,Customer unavailable,Failed,723.68,0.0,120.0
+JM-00306,2026-01-23,Prepaid,8003.22,Enugu,Urban,True,True,Courier C,1,None,Delivered,1222.44,0.0,120.0
+JM-00307,2026-10-23,COD,75601.11,Lagos Island,Urban,True,True,Courier C,1,None,Delivered,2261.37,0.0,30.0
+JM-00308,2026-06-26,COD,17417.28,Lagos Island,Urban,True,True,Courier A,1,None,Delivered,773.57,0.0,0.0
+JM-00309,2026-08-16,COD,12397.67,Abuja,Urban,True,True,Courier C,1,None,Delivered,1811.78,0.0,120.0
+JM-00310,2026-10-18,COD,10184.5,Abuja,Urban,True,True,Courier C,1,None,Delivered,1010.04,0.0,120.0
+JM-00311,2026-11-16,COD,24677.71,Port Harcourt,Urban,False,True,Courier B,1,Unable to locate address,Failed,1085.09,0.0,50.0
+JM-00312,2026-03-24,Prepaid,35800.26,Ibadan,Urban,True,True,Courier D,1,None,Delivered,2461.17,0.0,80.0
+JM-00313,2026-10-07,COD,17415.82,Lagos Island,Urban,True,True,Courier C,1,None,Delivered,2243.76,0.0,50.0
+JM-00314,2026-05-26,COD,5355.18,Lagos Mainland,Urban,True,True,Courier C,1,Customer unavailable,Failed,2194.89,0.0,80.0
+JM-00315,2026-05-15,Prepaid,39600.47,Lagos Island,Urban,True,True,Courier A,1,None,Delivered,2369.1,0.0,80.0
+JM-00316,2026-05-28,COD,17002.78,Other urban,Urban,False,True,Courier E,1,Incorrect/incomplete address,Failed,1832.85,0.0,0.0
+JM-00317,2026-04-23,COD,31706.17,Lagos Mainland,Urban,True,False,Courier A,1,None,Delivered,2261.12,0.0,0.0
+JM-00318,2026-06-07,COD,13958.08,Ibadan,Urban,False,True,Courier D,2,Recovered after redelivery,Delivered,712.76,594.97,80.0
+JM-00319,2026-11-20,Prepaid,6891.59,Other urban,Urban,True,True,Courier D,1,None,Delivered,1478.05,0.0,30.0
+JM-00320,2026-07-03,Prepaid,15202.95,Abuja,Urban,False,True,Courier C,1,Unable to locate address,Failed,2124.49,0.0,80.0
+JM-00321,2026-01-01,Prepaid,31890.84,Kano,Urban,True,True,Courier E,1,None,Delivered,2251.08,0.0,30.0
+JM-00322,2026-01-10,COD,44726.07,Other urban,Urban,True,True,Courier D,1,Courier delay,Delivered,1643.46,0.0,50.0
+JM-00323,2026-11-27,Prepaid,32657.24,Other urban,Urban,False,True,Courier A,1,Unable to locate address,Failed,1027.12,0.0,0.0
+JM-00324,2026-11-09,COD,93317.19,Other urban,Urban,True,True,Courier C,1,None,Delivered,2291.47,0.0,0.0
+JM-00325,2026-08-25,COD,21411.51,Port Harcourt,Urban,True,True,Courier D,1,None,Delivered,993.44,0.0,30.0
+JM-00326,2026-02-24,COD,23774.42,Peri-urban,Peri-urban,True,True,Courier B,1,Customer refusal,Customer refused,2318.73,0.0,0.0
+JM-00327,2026-09-25,COD,6912.07,Peri-urban,Peri-urban,True,True,Courier A,1,None,Delivered,1677.21,0.0,50.0
+JM-00328,2026-03-02,Prepaid,42916.42,Port Harcourt,Urban,False,False,Courier D,1,Unable to locate address,Failed,966.86,0.0,80.0
+JM-00329,2026-03-27,COD,17827.35,Lagos Mainland,Urban,True,False,Courier C,1,Customer unavailable,Delivered,2204.84,0.0,80.0
+JM-00330,2026-01-21,Prepaid,9019.44,Enugu,Urban,True,True,Courier C,1,None,Delivered,2231.38,0.0,30.0
+JM-00331,2026-11-15,COD,49354.89,Lagos Island,Urban,True,False,Courier B,1,None,Delivered,1652.3,0.0,120.0
+JM-00332,2026-06-23,COD,17427.4,Peri-urban,Peri-urban,True,True,Courier B,1,None,Delivered,2391.49,0.0,80.0
+JM-00333,2026-11-20,Prepaid,58703.21,Ibadan,Urban,True,True,Courier B,1,None,Delivered,2287.47,0.0,50.0
+JM-00334,2026-06-08,Prepaid,29834.15,Ibadan,Urban,True,True,Courier D,1,Courier delay,Failed,817.44,0.0,50.0
+JM-00335,2026-01-11,COD,44140.89,Other urban,Urban,True,True,Courier D,1,None,Delivered,2136.17,0.0,30.0
+JM-00336,2026-10-20,COD,77454.51,Abuja,Urban,True,True,Courier B,1,None,Delivered,1001.21,0.0,0.0
+JM-00337,2026-10-26,Prepaid,13956.83,Abuja,Urban,True,False,Courier C,1,Customer unavailable,Failed,944.32,0.0,120.0
+JM-00338,2026-11-06,COD,10221.66,Ibadan,Urban,True,True,Courier B,1,None,Delivered,1228.51,0.0,50.0
+JM-00339,2026-03-03,Prepaid,15983.85,Lagos Island,Urban,True,True,Courier A,1,Courier delay,Delivered,1868.76,0.0,30.0
+JM-00340,2026-06-11,COD,66241.43,Lagos Island,Urban,True,True,Courier B,1,None,Delivered,1517.05,0.0,0.0
+JM-00341,2026-02-21,COD,42037.56,Peri-urban,Peri-urban,True,True,Courier A,1,None,Delivered,2094.97,0.0,80.0
+JM-00342,2026-07-17,Prepaid,22804.94,Other urban,Urban,True,False,Courier E,1,Customer refusal,Customer refused,1912.75,0.0,50.0
+JM-00343,2026-11-19,Prepaid,18075.4,Port Harcourt,Urban,True,False,Courier E,1,None,Delivered,2478.93,0.0,30.0
+JM-00344,2026-06-05,COD,16402.85,Ibadan,Urban,False,True,Courier E,1,Incorrect/incomplete address,Failed,2327.34,0.0,0.0
+JM-00345,2026-04-14,COD,11156.72,Port Harcourt,Urban,True,False,Courier D,1,Customer unavailable,Failed,2127.49,0.0,80.0
+JM-00346,2026-09-27,COD,31758.4,Abuja,Urban,False,True,Courier C,1,Incorrect/incomplete address,Failed,2201.06,0.0,0.0
+JM-00347,2026-11-19,COD,33562.21,Port Harcourt,Urban,True,False,Courier B,1,None,Delivered,1633.48,0.0,50.0
+JM-00348,2026-06-26,Prepaid,5145.8,Lagos Island,Urban,True,False,Courier D,2,Customer unavailable,Failed,1363.11,943.42,0.0
+JM-00349,2026-08-07,COD,18507.03,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,1219.63,0.0,0.0
+JM-00350,2026-03-27,COD,39216.8,Lagos Mainland,Urban,True,True,Courier A,1,Customer refusal,Customer refused,1778.74,0.0,80.0
+JM-00351,2026-05-24,COD,26143.23,Lagos Mainland,Urban,True,True,Courier E,1,None,Delivered,2160.18,0.0,50.0
+JM-00352,2026-07-25,COD,70146.21,Ibadan,Urban,True,True,Courier D,1,None,Delivered,1879.75,0.0,50.0
+JM-00353,2026-01-14,COD,43260.69,Abuja,Urban,True,True,Courier E,1,None,Delivered,1921.18,0.0,50.0
+JM-00354,2026-06-19,Prepaid,18974.98,Ibadan,Urban,True,True,Courier D,1,None,Delivered,1396.81,0.0,30.0
+JM-00355,2026-08-25,COD,44069.55,Abuja,Urban,True,True,Courier D,1,Courier delay,Failed,1353.05,0.0,30.0
+JM-00356,2026-10-01,COD,20881.62,Abuja,Urban,True,True,Courier E,1,None,Delivered,2598.18,0.0,0.0
+JM-00357,2026-08-29,COD,83777.54,Abuja,Urban,True,True,Courier B,1,None,Delivered,2551.44,0.0,30.0
+JM-00358,2026-10-09,Prepaid,41332.36,Rural,Rural,True,True,Courier A,1,None,Delivered,1878.15,0.0,120.0
+JM-00359,2026-09-29,COD,20452.34,Abuja,Urban,True,True,Courier D,1,None,Delivered,1970.14,0.0,0.0
+JM-00360,2026-03-01,COD,70987.79,Peri-urban,Peri-urban,True,True,Courier E,1,None,Delivered,1685.53,0.0,30.0
+JM-00361,2026-04-26,COD,26277.47,Ibadan,Urban,True,False,Courier A,1,Customer unavailable,Failed,2274.43,0.0,0.0
+JM-00362,2026-04-08,COD,7808.33,Peri-urban,Peri-urban,True,True,Courier A,1,None,Delivered,1645.62,0.0,80.0
+JM-00363,2026-03-01,COD,34314.73,Lagos Island,Urban,True,True,Courier E,1,None,Delivered,2363.92,0.0,120.0
+JM-00364,2026-08-12,Prepaid,37631.07,Abuja,Urban,True,True,Courier B,1,Customer refusal,Customer refused,1452.34,0.0,0.0
+JM-00365,2026-01-31,COD,10200.59,Abuja,Urban,True,True,Courier B,1,None,Delivered,972.35,0.0,80.0
+JM-00366,2026-05-05,COD,63257.04,Lagos Mainland,Urban,True,True,Courier E,1,Courier delay,Failed,1537.94,0.0,0.0
+JM-00367,2026-06-06,COD,3809.26,Ibadan,Urban,True,True,Courier A,1,Customer refusal,Customer refused,1503.86,0.0,80.0
+JM-00368,2026-03-31,COD,18521.83,Abuja,Urban,True,True,Courier A,1,None,Delivered,2318.55,0.0,30.0
+JM-00369,2026-02-24,COD,8181.92,Lagos Mainland,Urban,True,True,Courier C,1,None,Delivered,2466.56,0.0,50.0
+JM-00370,2026-05-20,COD,22234.16,Ibadan,Urban,True,True,Courier A,1,None,Delivered,2414.5,0.0,30.0
+JM-00371,2026-10-31,Prepaid,29654.38,Other urban,Urban,True,True,Courier D,1,None,Delivered,1737.67,0.0,120.0
+JM-00372,2026-08-14,COD,55702.92,Abuja,Urban,True,False,Courier A,1,None,Delivered,1613.06,0.0,120.0
+JM-00373,2026-08-13,COD,22459.56,Lagos Mainland,Urban,True,False,Courier A,1,None,Delivered,2314.35,0.0,0.0
+JM-00374,2026-09-04,COD,12050.81,Rural,Rural,False,True,Courier B,2,Recovered after redelivery,Delivered,2429.17,503.86,80.0
+JM-00375,2026-05-17,COD,38493.71,Abuja,Urban,True,True,Courier E,1,None,Delivered,1556.32,0.0,0.0
+JM-00376,2026-08-14,Prepaid,11147.31,Lagos Mainland,Urban,True,False,Courier B,1,None,Delivered,891.81,0.0,0.0
+JM-00377,2026-07-18,Prepaid,8604.33,Other urban,Urban,True,True,Courier B,1,None,Delivered,1260.58,0.0,50.0
+JM-00378,2026-04-16,COD,28888.54,Ibadan,Urban,True,True,Courier D,1,None,Delivered,2272.71,0.0,30.0
+JM-00379,2026-10-17,COD,25502.6,Other urban,Urban,True,True,Courier B,1,Customer refusal,Customer refused,2216.6,0.0,50.0
+JM-00380,2026-09-19,Prepaid,15580.39,Abuja,Urban,True,True,Courier E,1,None,Delivered,1512.12,0.0,80.0
+JM-00381,2026-08-26,COD,19665.55,Port Harcourt,Urban,True,False,Courier D,1,None,Delivered,763.62,0.0,0.0
+JM-00382,2026-04-21,COD,29712.63,Port Harcourt,Urban,True,True,Courier B,1,None,Delivered,1600.57,0.0,50.0
+JM-00383,2026-03-11,COD,26468.34,Ibadan,Urban,True,True,Courier B,1,None,Delivered,1453.08,0.0,0.0
+JM-00384,2026-03-26,COD,19575.06,Lagos Mainland,Urban,True,True,Courier D,1,Customer refusal,Customer refused,2199.2,0.0,30.0
+JM-00385,2026-09-01,COD,42001.61,Ibadan,Urban,True,False,Courier A,1,None,Delivered,2445.72,0.0,120.0
+JM-00386,2026-10-30,COD,12406.59,Lagos Island,Urban,True,True,Courier E,1,None,Delivered,1686.37,0.0,30.0
+JM-00387,2026-09-28,Prepaid,12288.35,Lagos Island,Urban,True,True,Courier A,1,None,Delivered,2127.05,0.0,30.0
+JM-00388,2026-01-28,COD,33201.21,Lagos Island,Urban,True,True,Courier A,1,Customer unavailable,Failed,835.22,0.0,80.0
+JM-00389,2026-02-21,Prepaid,38566.34,Rural,Rural,True,True,Courier C,1,None,Delivered,1035.27,0.0,120.0
+JM-00390,2026-07-29,Prepaid,13949.13,Lagos Mainland,Urban,True,True,Courier C,2,Courier delay,Failed,2187.72,1053.9,80.0
+JM-00391,2026-01-07,COD,98304.14,Port Harcourt,Urban,True,False,Courier B,1,None,Delivered,984.68,0.0,0.0
+JM-00392,2026-09-02,Prepaid,48499.91,Ibadan,Urban,True,True,Courier A,1,Customer refusal,Customer refused,1237.96,0.0,120.0
+JM-00393,2026-09-23,Prepaid,20525.21,Other urban,Urban,True,False,Courier C,1,None,Delivered,2233.15,0.0,80.0
+JM-00394,2026-09-19,COD,28352.42,Lagos Mainland,Urban,True,True,Courier E,1,Customer unavailable,Failed,2403.55,0.0,0.0
+JM-00395,2026-01-29,Prepaid,12763.18,Lagos Mainland,Urban,False,True,Courier A,2,Recovered after redelivery,Delivered,1545.19,850.89,120.0
+JM-00396,2026-09-16,COD,33039.44,Enugu,Urban,False,True,Courier C,1,Incorrect/incomplete address,Failed,1892.15,0.0,120.0
+JM-00397,2026-07-27,Prepaid,19934.21,Port Harcourt,Urban,True,True,Courier C,1,None,Delivered,1454.21,0.0,50.0
+JM-00398,2026-03-19,COD,9005.93,Ibadan,Urban,True,True,Courier E,1,Courier delay,Delivered,893.36,0.0,120.0
+JM-00399,2026-01-07,COD,63311.3,Peri-urban,Peri-urban,False,True,Courier B,1,Unable to locate address,Failed,936.76,0.0,80.0
+JM-00400,2026-12-01,Prepaid,12531.15,Lagos Mainland,Urban,True,False,Courier C,1,None,Delivered,1946.31,0.0,0.0
+JM-00401,2026-06-12,Prepaid,5555.91,Lagos Island,Urban,False,True,Courier D,1,Incorrect/incomplete address,Failed,2559.74,0.0,120.0
+JM-00402,2026-11-11,COD,13314.89,Lagos Island,Urban,True,True,Courier D,1,Customer unavailable,Failed,1022.42,0.0,50.0
+JM-00403,2026-04-18,COD,16478.76,Enugu,Urban,True,True,Courier D,1,None,Delivered,2439.03,0.0,50.0
+JM-00404,2026-07-03,Prepaid,12892.51,Lagos Mainland,Urban,True,True,Courier B,1,None,Delivered,1042.65,0.0,50.0
+JM-00405,2026-01-07,COD,18104.83,Other urban,Urban,True,True,Courier C,1,None,Delivered,2446.52,0.0,50.0
+JM-00406,2026-11-16,COD,105741.41,Peri-urban,Peri-urban,True,True,Courier B,1,None,Delivered,726.55,0.0,50.0
+JM-00407,2026-03-18,COD,34883.99,Lagos Island,Urban,True,True,Courier B,1,None,Delivered,962.4,0.0,0.0
+JM-00408,2026-05-09,COD,31382.55,Lagos Island,Urban,True,True,Courier B,1,None,Delivered,1263.14,0.0,30.0
+JM-00409,2026-02-06,COD,15472.34,Lagos Mainland,Urban,True,False,Courier C,1,None,Delivered,1753.97,0.0,80.0
+JM-00410,2026-04-14,Prepaid,29892.04,Peri-urban,Peri-urban,True,True,Courier A,1,None,Delivered,2266.55,0.0,0.0
+JM-00411,2026-02-20,COD,15742.2,Abuja,Urban,False,True,Courier E,1,Unable to locate address,Failed,2420.67,0.0,120.0
+JM-00412,2026-05-31,COD,6863.46,Kano,Urban,True,True,Courier B,1,Customer refusal,Customer refused,1908.25,0.0,50.0
+JM-00413,2026-02-07,COD,94709.7,Other urban,Urban,True,True,Courier A,1,None,Delivered,2315.82,0.0,30.0
+JM-00414,2026-08-14,COD,57567.2,Lagos Island,Urban,True,True,Courier E,1,None,Delivered,1874.34,0.0,50.0
+JM-00415,2026-09-11,COD,15534.36,Port Harcourt,Urban,True,True,Courier B,1,None,Delivered,2367.11,0.0,120.0
+JM-00416,2026-11-07,COD,38553.94,Lagos Island,Urban,True,True,Courier A,1,Customer unavailable,Failed,2093.36,0.0,120.0
+JM-00417,2026-09-16,Prepaid,13072.17,Ibadan,Urban,True,True,Courier D,1,None,Delivered,1656.0,0.0,0.0
+JM-00418,2026-06-25,Prepaid,25222.54,Kano,Urban,True,True,Courier A,1,Courier delay,Failed,2562.02,0.0,30.0
+JM-00419,2026-01-01,Prepaid,23765.26,Lagos Mainland,Urban,True,True,Courier B,1,None,Delivered,2162.53,0.0,50.0
+JM-00420,2026-11-26,Prepaid,140350.34,Lagos Island,Urban,True,True,Courier D,1,None,Delivered,770.61,0.0,80.0
+JM-00421,2026-05-03,COD,32987.15,Ibadan,Urban,True,True,Courier D,1,None,Delivered,850.23,0.0,120.0
+JM-00422,2026-05-23,COD,26722.78,Lagos Island,Urban,True,False,Courier C,1,None,Delivered,1923.14,0.0,120.0
+JM-00423,2026-03-12,COD,78458.47,Peri-urban,Peri-urban,True,True,Courier C,1,None,Delivered,1329.78,0.0,0.0
+JM-00424,2026-08-29,Prepaid,4384.04,Kano,Urban,True,True,Courier B,1,None,Delivered,2549.19,0.0,0.0
+JM-00425,2026-04-07,COD,10341.95,Peri-urban,Peri-urban,True,True,Courier C,1,None,Delivered,1673.15,0.0,30.0
+JM-00426,2026-03-01,COD,17735.45,Peri-urban,Peri-urban,True,True,Courier B,1,None,Delivered,1218.57,0.0,30.0
+JM-00427,2026-04-25,COD,18450.83,Port Harcourt,Urban,True,True,Courier E,1,None,Delivered,1081.27,0.0,0.0
+JM-00428,2026-06-01,COD,27599.03,Port Harcourt,Urban,False,False,Courier A,2,Incorrect/incomplete address,Failed,936.45,704.22,0.0
+JM-00429,2026-08-18,Prepaid,11916.68,Peri-urban,Peri-urban,True,True,Courier B,1,None,Delivered,1800.58,0.0,0.0
+JM-00430,2026-01-13,COD,35707.33,Other urban,Urban,True,True,Courier C,1,None,Delivered,951.53,0.0,0.0
+JM-00431,2026-09-04,Prepaid,11229.34,Lagos Island,Urban,True,True,Courier B,1,None,Delivered,1560.86,0.0,50.0
+JM-00432,2026-02-26,COD,3537.75,Enugu,Urban,True,False,Courier E,1,None,Delivered,1697.33,0.0,50.0
+JM-00433,2026-02-14,Prepaid,67927.85,Other urban,Urban,True,True,Courier B,1,Customer unavailable,Failed,1358.17,0.0,50.0
+JM-00434,2026-04-26,COD,16818.82,Lagos Mainland,Urban,True,True,Courier D,1,None,Delivered,1548.91,0.0,0.0
+JM-00435,2026-09-27,COD,9962.59,Ibadan,Urban,True,True,Courier D,1,None,Delivered,1301.27,0.0,50.0
+JM-00436,2026-01-06,COD,10383.22,Abuja,Urban,True,True,Courier E,1,Courier delay,Failed,2180.36,0.0,30.0
+JM-00437,2026-10-19,COD,13046.96,Lagos Mainland,Urban,True,True,Courier B,1,None,Delivered,1391.81,0.0,0.0
+JM-00438,2026-02-24,COD,13987.41,Peri-urban,Peri-urban,False,True,Courier C,2,Incorrect/incomplete address,Failed,1217.73,909.99,50.0
+JM-00439,2026-01-02,COD,30337.21,Ibadan,Urban,True,True,Courier D,1,Customer unavailable,Failed,855.65,0.0,80.0
+JM-00440,2026-04-28,COD,145878.81,Kano,Urban,False,True,Courier B,1,Incorrect/incomplete address,Failed,2000.65,0.0,0.0
+JM-00441,2026-03-02,COD,27081.46,Port Harcourt,Urban,False,True,Courier B,1,Unable to locate address,Failed,1530.02,0.0,0.0
+JM-00442,2026-03-01,COD,8413.89,Lagos Island,Urban,True,True,Courier B,1,None,Delivered,1993.84,0.0,50.0
+JM-00443,2026-06-17,Prepaid,37689.88,Port Harcourt,Urban,True,True,Courier D,1,None,Delivered,1221.83,0.0,50.0
+JM-00444,2026-02-03,COD,16959.1,Enugu,Urban,True,True,Courier D,1,None,Delivered,1996.35,0.0,30.0
+JM-00445,2026-02-11,COD,16839.68,Other urban,Urban,True,True,Courier E,1,None,Delivered,1222.37,0.0,80.0
+JM-00446,2026-01-25,COD,28103.2,Abuja,Urban,True,True,Courier C,1,None,Delivered,938.12,0.0,120.0
+JM-00447,2026-04-04,Prepaid,40535.9,Lagos Island,Urban,True,True,Courier C,1,None,Delivered,2172.86,0.0,120.0
+JM-00448,2026-03-23,COD,5934.94,Lagos Island,Urban,True,True,Courier D,1,None,Delivered,1686.7,0.0,50.0
+JM-00449,2026-02-20,COD,14621.62,Ibadan,Urban,True,True,Courier C,1,None,Delivered,2333.72,0.0,0.0
+JM-00450,2026-03-09,Prepaid,25591.2,Lagos Island,Urban,False,True,Courier E,1,Incorrect/incomplete address,Failed,1119.67,0.0,50.0
+JM-00451,2026-03-02,Prepaid,16961.68,Port Harcourt,Urban,True,True,Courier E,1,None,Delivered,2370.93,0.0,50.0
+JM-00452,2026-05-06,COD,2500.0,Enugu,Urban,True,True,Courier A,1,None,Delivered,1969.06,0.0,80.0
+JM-00453,2026-06-08,COD,22447.78,Peri-urban,Peri-urban,True,False,Courier D,1,Customer unavailable,Failed,1244.71,0.0,50.0
+JM-00454,2026-06-26,Prepaid,21740.34,Kano,Urban,True,True,Courier D,1,None,Delivered,2330.85,0.0,0.0
+JM-00455,2026-07-19,COD,66323.05,Lagos Island,Urban,True,False,Courier A,1,None,Delivered,1132.84,0.0,30.0
+JM-00456,2026-03-16,Prepaid,11983.67,Lagos Mainland,Urban,True,False,Courier D,1,None,Delivered,1002.24,0.0,0.0
+JM-00457,2026-04-17,COD,9373.42,Port Harcourt,Urban,True,True,Courier A,1,Courier delay,Failed,1302.38,0.0,80.0
+JM-00458,2026-08-06,COD,54655.86,Ibadan,Urban,True,False,Courier E,1,None,Delivered,1005.18,0.0,30.0
+JM-00459,2026-02-04,COD,23502.99,Lagos Mainland,Urban,True,False,Courier B,1,Courier delay,Delivered,1375.18,0.0,80.0
+JM-00460,2026-08-03,COD,44476.97,Lagos Mainland,Urban,True,True,Courier C,1,None,Delivered,783.33,0.0,0.0
+JM-00461,2026-03-20,Prepaid,26096.19,Abuja,Urban,True,True,Courier B,1,None,Delivered,1074.24,0.0,0.0
+JM-00462,2026-04-19,COD,56464.58,Port Harcourt,Urban,True,False,Courier B,1,None,Delivered,1857.48,0.0,80.0
+JM-00463,2026-10-13,COD,10704.74,Abuja,Urban,True,True,Courier E,1,Courier delay,Failed,2401.89,0.0,80.0
+JM-00464,2026-07-20,Prepaid,45688.15,Peri-urban,Peri-urban,True,True,Courier A,1,Customer refusal,Customer refused,2278.21,0.0,30.0
+JM-00465,2026-02-10,Prepaid,48652.45,Lagos Mainland,Urban,True,True,Courier D,1,None,Delivered,1744.3,0.0,120.0
+JM-00466,2026-01-14,COD,29084.37,Lagos Island,Urban,True,True,Courier D,1,None,Delivered,1224.87,0.0,30.0
+JM-00467,2026-11-26,COD,51404.34,Port Harcourt,Urban,True,True,Courier C,1,None,Delivered,1365.0,0.0,120.0
+JM-00468,2026-09-08,COD,35239.83,Lagos Mainland,Urban,True,False,Courier D,1,None,Delivered,1251.89,0.0,120.0
+JM-00469,2026-07-06,Prepaid,7630.19,Abuja,Urban,True,False,Courier A,1,None,Delivered,2337.47,0.0,30.0
+JM-00470,2026-08-18,COD,6101.84,Lagos Mainland,Urban,True,True,Courier C,1,None,Delivered,1026.33,0.0,120.0
+JM-00471,2026-07-21,Prepaid,14430.42,Kano,Urban,True,False,Courier A,1,Customer unavailable,Failed,1282.98,0.0,0.0
+JM-00472,2026-11-08,COD,26264.79,Ibadan,Urban,True,True,Courier C,1,None,Delivered,1117.06,0.0,0.0
+JM-00473,2026-03-18,Prepaid,22016.1,Port Harcourt,Urban,True,True,Courier E,1,None,Delivered,1306.04,0.0,80.0
+JM-00474,2026-11-26,Prepaid,15998.88,Abuja,Urban,True,False,Courier E,1,None,Delivered,1112.93,0.0,50.0
+JM-00475,2026-04-12,COD,47118.58,Lagos Island,Urban,True,True,Courier A,1,None,Delivered,1488.7,0.0,80.0
+JM-00476,2026-11-13,COD,61653.83,Enugu,Urban,True,True,Courier D,1,None,Delivered,1031.34,0.0,0.0
+JM-00477,2026-08-09,COD,22547.6,Lagos Island,Urban,True,True,Courier C,1,Customer unavailable,Failed,2345.72,0.0,30.0
+JM-00478,2026-02-06,Prepaid,4494.78,Ibadan,Urban,True,True,Courier A,1,None,Delivered,1541.8,0.0,120.0
+JM-00479,2026-02-27,Prepaid,30078.45,Abuja,Urban,True,True,Courier E,1,None,Delivered,798.97,0.0,30.0
+JM-00480,2026-03-23,COD,12702.3,Lagos Island,Urban,True,False,Courier E,1,None,Delivered,771.95,0.0,30.0
+JM-00481,2026-02-04,COD,124725.84,Lagos Mainland,Urban,True,True,Courier C,1,None,Delivered,708.45,0.0,30.0
+JM-00482,2026-05-13,Prepaid,18123.1,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,1531.46,0.0,0.0
+JM-00483,2026-06-04,COD,12953.89,Ibadan,Urban,True,True,Courier E,1,None,Delivered,895.58,0.0,80.0
+JM-00484,2026-10-04,COD,23412.86,Port Harcourt,Urban,True,True,Courier E,1,None,Delivered,1068.6,0.0,50.0
+JM-00485,2026-01-17,COD,31308.73,Kano,Urban,True,True,Courier B,1,Customer refusal,Customer refused,1631.76,0.0,50.0
+JM-00486,2026-07-09,Prepaid,74639.37,Peri-urban,Peri-urban,True,True,Courier E,1,None,Delivered,2519.43,0.0,80.0
+JM-00487,2026-09-20,Prepaid,21164.26,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,1330.99,0.0,80.0
+JM-00488,2026-09-05,COD,20557.23,Peri-urban,Peri-urban,True,False,Courier C,1,None,Delivered,1865.38,0.0,50.0
+JM-00489,2026-04-09,COD,20746.13,Enugu,Urban,True,False,Courier C,1,None,Delivered,1176.73,0.0,120.0
+JM-00490,2026-09-24,COD,23857.76,Kano,Urban,True,False,Courier B,1,None,Delivered,2341.27,0.0,80.0
+JM-00491,2026-05-27,COD,26615.78,Lagos Island,Urban,True,False,Courier D,1,None,Delivered,1168.84,0.0,50.0
+JM-00492,2026-07-25,Prepaid,38375.22,Abuja,Urban,True,False,Courier A,1,None,Delivered,1806.62,0.0,120.0
+JM-00493,2026-03-10,COD,4999.24,Lagos Mainland,Urban,True,True,Courier D,1,None,Delivered,1936.79,0.0,80.0
+JM-00494,2026-05-24,COD,14673.79,Peri-urban,Peri-urban,True,False,Courier E,2,Customer unavailable,Failed,1512.92,1016.45,120.0
+JM-00495,2026-07-20,COD,24474.96,Other urban,Urban,False,True,Courier C,1,Incorrect/incomplete address,Failed,1111.16,0.0,50.0
+JM-00496,2026-04-07,Prepaid,31741.22,Lagos Mainland,Urban,True,True,Courier E,1,Customer unavailable,Failed,1767.57,0.0,120.0
+JM-00497,2026-04-15,Prepaid,4902.37,Abuja,Urban,True,True,Courier B,1,None,Delivered,1995.45,0.0,30.0
+JM-00498,2026-10-28,COD,15834.29,Abuja,Urban,True,True,Courier B,1,None,Delivered,2171.93,0.0,30.0
+JM-00499,2026-11-18,COD,44153.96,Abuja,Urban,True,True,Courier A,1,None,Delivered,1629.92,0.0,80.0
+JM-00500,2026-09-29,Prepaid,29673.1,Lagos Island,Urban,False,False,Courier D,1,Incorrect/incomplete address,Failed,1511.17,0.0,80.0
+JM-00501,2026-02-22,COD,10542.38,Enugu,Urban,True,False,Courier D,1,Courier delay,Delivered,2103.64,0.0,30.0
+JM-00502,2026-10-27,Prepaid,7009.77,Lagos Mainland,Urban,True,True,Courier E,1,Courier delay,Delivered,2470.15,0.0,0.0
+JM-00503,2026-08-18,COD,29709.87,Ibadan,Urban,True,True,Courier D,1,Courier delay,Delivered,804.88,0.0,30.0
+JM-00504,2026-01-20,COD,24123.23,Other urban,Urban,True,True,Courier E,1,Courier delay,Failed,1098.23,0.0,0.0
+JM-00505,2026-05-03,COD,11846.36,Port Harcourt,Urban,True,True,Courier E,1,None,Delivered,972.04,0.0,80.0
+JM-00506,2026-04-15,COD,27413.29,Other urban,Urban,True,True,Courier C,1,Customer refusal,Customer refused,744.7,0.0,30.0
+JM-00507,2026-10-21,COD,23314.8,Lagos Mainland,Urban,True,True,Courier B,1,None,Delivered,2193.34,0.0,0.0
+JM-00508,2026-05-29,COD,29275.88,Lagos Island,Urban,True,True,Courier C,1,None,Delivered,1783.37,0.0,0.0
+JM-00509,2026-11-03,COD,13638.42,Port Harcourt,Urban,True,True,Courier E,1,Customer refusal,Customer refused,2240.07,0.0,80.0
+JM-00510,2026-01-31,COD,38124.82,Peri-urban,Peri-urban,False,True,Courier B,1,Incorrect/incomplete address,Failed,1744.3,0.0,120.0
+JM-00511,2026-07-28,COD,14746.01,Ibadan,Urban,True,False,Courier D,1,None,Delivered,822.26,0.0,30.0
+JM-00512,2026-03-28,COD,21373.5,Lagos Mainland,Urban,True,True,Courier B,1,Customer refusal,Customer refused,892.28,0.0,30.0
+JM-00513,2026-03-07,Prepaid,47292.57,Lagos Mainland,Urban,True,True,Courier D,1,None,Delivered,1652.34,0.0,30.0
+JM-00514,2026-07-19,COD,52643.66,Abuja,Urban,True,False,Courier E,1,None,Delivered,2062.22,0.0,30.0
+JM-00515,2026-07-25,Prepaid,12784.06,Enugu,Urban,True,True,Courier E,1,None,Delivered,717.93,0.0,120.0
+JM-00516,2026-06-01,Prepaid,31717.27,Kano,Urban,True,True,Courier C,1,Customer unavailable,Delivered,1741.31,0.0,120.0
+JM-00517,2026-01-16,COD,9937.85,Ibadan,Urban,True,True,Courier D,1,None,Delivered,1891.54,0.0,120.0
+JM-00518,2026-11-07,Prepaid,92188.69,Port Harcourt,Urban,True,True,Courier B,1,None,Delivered,1854.62,0.0,0.0
+JM-00519,2026-03-02,Prepaid,14037.36,Enugu,Urban,True,True,Courier D,1,Customer unavailable,Failed,1198.89,0.0,0.0
+JM-00520,2026-09-15,COD,25042.64,Lagos Island,Urban,True,True,Courier D,1,None,Delivered,854.4,0.0,50.0
+JM-00521,2026-05-01,COD,23300.64,Abuja,Urban,True,True,Courier A,1,Customer refusal,Customer refused,2218.98,0.0,0.0
+JM-00522,2026-07-20,COD,25918.74,Other urban,Urban,True,True,Courier A,1,None,Delivered,1948.62,0.0,120.0
+JM-00523,2026-06-22,COD,4198.75,Other urban,Urban,True,True,Courier B,1,None,Delivered,2133.42,0.0,30.0
+JM-00524,2026-02-05,COD,28370.92,Peri-urban,Peri-urban,True,True,Courier B,1,Courier delay,Failed,1736.72,0.0,120.0
+JM-00525,2026-02-11,COD,8042.83,Lagos Island,Urban,True,True,Courier A,1,None,Delivered,2264.98,0.0,0.0
+JM-00526,2026-10-25,Prepaid,25513.14,Lagos Island,Urban,True,False,Courier A,1,Customer unavailable,Failed,2567.71,0.0,50.0
+JM-00527,2026-02-02,COD,29455.09,Enugu,Urban,True,False,Courier A,1,None,Delivered,830.26,0.0,80.0
+JM-00528,2026-02-15,Prepaid,25028.09,Other urban,Urban,True,False,Courier E,1,None,Delivered,2401.78,0.0,80.0
+JM-00529,2026-05-08,Prepaid,60272.83,Lagos Mainland,Urban,True,False,Courier A,1,None,Delivered,2404.19,0.0,30.0
+JM-00530,2026-03-07,COD,13196.32,Lagos Island,Urban,False,False,Courier D,1,Unable to locate address,Failed,1858.03,0.0,0.0
+JM-00531,2026-11-02,COD,6217.62,Lagos Mainland,Urban,True,True,Courier B,1,None,Delivered,1485.26,0.0,120.0
+JM-00532,2026-05-03,COD,2754.62,Kano,Urban,True,False,Courier B,1,None,Delivered,2044.87,0.0,0.0
+JM-00533,2026-06-05,Prepaid,37008.32,Ibadan,Urban,False,False,Courier A,2,Unable to locate address,Failed,2242.37,743.57,80.0
+JM-00534,2026-07-11,COD,5103.33,Enugu,Urban,True,True,Courier E,1,None,Delivered,1486.47,0.0,30.0
+JM-00535,2026-08-25,Prepaid,27950.66,Ibadan,Urban,True,True,Courier E,1,Customer unavailable,Delivered,1676.14,0.0,80.0
+JM-00536,2026-06-19,Prepaid,29353.62,Kano,Urban,True,True,Courier A,1,None,Delivered,2306.49,0.0,80.0
+JM-00537,2026-03-25,COD,61592.82,Enugu,Urban,True,True,Courier D,1,None,Delivered,1266.91,0.0,120.0
+JM-00538,2026-11-11,COD,13920.9,Kano,Urban,True,True,Courier B,1,None,Delivered,1214.4,0.0,30.0
+JM-00539,2026-02-03,COD,24960.54,Ibadan,Urban,False,True,Courier D,1,Unable to locate address,Failed,1177.4,0.0,50.0
+JM-00540,2026-11-29,COD,24691.77,Other urban,Urban,True,True,Courier A,1,Customer unavailable,Failed,1331.02,0.0,80.0
+JM-00541,2026-04-07,Prepaid,22566.83,Other urban,Urban,True,True,Courier C,1,None,Delivered,1607.8,0.0,50.0
+JM-00542,2026-05-08,Prepaid,34120.16,Lagos Mainland,Urban,True,True,Courier D,1,None,Delivered,1195.08,0.0,0.0
+JM-00543,2026-06-23,Prepaid,50910.75,Lagos Mainland,Urban,False,True,Courier B,1,Unable to locate address,Failed,2297.48,0.0,50.0
+JM-00544,2026-02-15,Prepaid,16973.81,Lagos Island,Urban,True,False,Courier C,1,None,Delivered,1255.25,0.0,80.0
+JM-00545,2026-03-30,Prepaid,147836.53,Lagos Mainland,Urban,True,True,Courier D,1,None,Delivered,2350.72,0.0,30.0
+JM-00546,2026-08-04,COD,83017.98,Port Harcourt,Urban,True,True,Courier B,1,None,Delivered,787.28,0.0,120.0
+JM-00547,2026-07-05,COD,29555.43,Rural,Rural,True,True,Courier B,1,None,Delivered,2288.45,0.0,30.0
+JM-00548,2026-11-01,COD,16598.59,Ibadan,Urban,True,True,Courier D,1,Courier delay,Failed,1565.91,0.0,30.0
+JM-00549,2026-01-26,COD,27022.21,Port Harcourt,Urban,True,True,Courier A,1,None,Delivered,995.63,0.0,120.0
+JM-00550,2026-05-11,Prepaid,146717.96,Abuja,Urban,True,True,Courier C,1,None,Delivered,1717.35,0.0,0.0
+JM-00551,2026-02-23,Prepaid,12357.16,Rural,Rural,True,True,Courier E,1,None,Delivered,2272.05,0.0,80.0
+JM-00552,2026-11-24,COD,33768.41,Kano,Urban,True,False,Courier B,2,Customer unavailable,Failed,1414.93,843.58,50.0
+JM-00553,2026-07-10,Prepaid,54401.96,Other urban,Urban,True,True,Courier C,1,Customer unavailable,Failed,2322.88,0.0,30.0
+JM-00554,2026-08-24,Prepaid,138116.4,Peri-urban,Peri-urban,True,True,Courier D,2,Courier delay,Failed,2560.05,1109.29,120.0
+JM-00555,2026-02-09,Prepaid,39612.05,Lagos Mainland,Urban,True,True,Courier D,1,None,Delivered,1566.37,0.0,30.0
+JM-00556,2026-09-09,Prepaid,22454.71,Lagos Island,Urban,False,True,Courier A,1,Incorrect/incomplete address,Failed,2593.67,0.0,80.0
+JM-00557,2026-06-18,COD,24381.25,Port Harcourt,Urban,True,True,Courier C,1,None,Delivered,1127.96,0.0,30.0
+JM-00558,2026-11-06,COD,32728.91,Lagos Island,Urban,True,False,Courier A,1,None,Delivered,1331.59,0.0,50.0
+JM-00559,2026-11-04,COD,8564.63,Peri-urban,Peri-urban,True,True,Courier B,2,Courier delay,Failed,1889.1,654.07,120.0
+JM-00560,2026-10-12,COD,26476.59,Peri-urban,Peri-urban,True,True,Courier A,1,Courier delay,Failed,2085.56,0.0,30.0
+JM-00561,2026-05-06,COD,244292.29,Lagos Island,Urban,True,False,Courier D,1,Courier delay,Failed,1750.44,0.0,80.0
+JM-00562,2026-06-22,Prepaid,16204.79,Peri-urban,Peri-urban,False,False,Courier A,1,Incorrect/incomplete address,Failed,1196.23,0.0,30.0
+JM-00563,2026-10-17,COD,25140.1,Rural,Rural,True,True,Courier C,1,Courier delay,Failed,1349.24,0.0,120.0
+JM-00564,2026-04-09,COD,20810.32,Abuja,Urban,True,True,Courier A,1,None,Delivered,1325.47,0.0,30.0
+JM-00565,2026-03-05,Prepaid,26430.22,Lagos Mainland,Urban,True,True,Courier D,1,Courier delay,Failed,1935.31,0.0,30.0
+JM-00566,2026-03-12,Prepaid,2500.0,Abuja,Urban,True,True,Courier D,1,None,Delivered,1557.43,0.0,0.0
+JM-00567,2026-04-25,COD,11490.57,Lagos Island,Urban,True,True,Courier E,1,None,Delivered,1844.72,0.0,80.0
+JM-00568,2026-06-26,Prepaid,8084.41,Abuja,Urban,True,True,Courier C,1,Customer refusal,Customer refused,1382.45,0.0,80.0
+JM-00569,2026-08-10,COD,17566.33,Abuja,Urban,True,False,Courier D,1,None,Delivered,1198.82,0.0,80.0
+JM-00570,2026-07-22,Prepaid,21061.25,Kano,Urban,True,True,Courier D,1,Courier delay,Delivered,1573.9,0.0,0.0
+JM-00571,2026-05-13,COD,35717.13,Rural,Rural,True,True,Courier B,1,Customer unavailable,Delivered,761.42,0.0,50.0
+JM-00572,2026-05-16,COD,75518.74,Abuja,Urban,True,True,Courier D,1,None,Delivered,1110.36,0.0,50.0
+JM-00573,2026-04-15,COD,23379.67,Ibadan,Urban,True,True,Courier A,1,None,Delivered,1630.88,0.0,120.0
+JM-00574,2026-01-08,COD,7868.43,Lagos Mainland,Urban,True,True,Courier E,1,None,Delivered,770.69,0.0,0.0
+JM-00575,2026-07-26,COD,47229.14,Other urban,Urban,False,False,Courier B,1,Incorrect/incomplete address,Failed,1378.33,0.0,30.0
+JM-00576,2026-05-31,COD,137927.57,Peri-urban,Peri-urban,True,True,Courier E,1,None,Delivered,1561.24,0.0,80.0
+JM-00577,2026-06-04,COD,9451.13,Other urban,Urban,True,True,Courier E,1,None,Delivered,767.24,0.0,30.0
+JM-00578,2026-03-07,COD,57785.78,Lagos Mainland,Urban,True,True,Courier D,1,Customer unavailable,Delivered,1658.86,0.0,50.0
+JM-00579,2026-11-01,COD,19883.48,Rural,Rural,True,False,Courier E,1,Customer unavailable,Delivered,2228.54,0.0,120.0
+JM-00580,2026-05-30,Prepaid,57833.25,Lagos Mainland,Urban,True,True,Courier D,1,Courier delay,Failed,1363.85,0.0,120.0
+JM-00581,2026-08-20,COD,10139.88,Enugu,Urban,False,True,Courier A,1,Unable to locate address,Failed,1840.62,0.0,120.0
+JM-00582,2026-01-23,Prepaid,59551.5,Abuja,Urban,True,True,Courier B,1,None,Delivered,1530.0,0.0,30.0
+JM-00583,2026-05-24,COD,3116.53,Rural,Rural,True,True,Courier B,1,None,Delivered,2358.76,0.0,120.0
+JM-00584,2026-11-02,COD,18534.66,Peri-urban,Peri-urban,True,False,Courier E,1,None,Delivered,2446.61,0.0,80.0
+JM-00585,2026-11-12,COD,33376.96,Other urban,Urban,True,True,Courier C,1,None,Delivered,1914.87,0.0,120.0
+JM-00586,2026-04-04,Prepaid,63454.1,Lagos Island,Urban,True,True,Courier C,1,None,Delivered,2549.33,0.0,0.0
+JM-00587,2026-04-08,COD,38982.3,Enugu,Urban,True,False,Courier B,1,None,Delivered,1951.29,0.0,50.0
+JM-00588,2026-03-08,Prepaid,17616.1,Lagos Mainland,Urban,True,False,Courier D,1,Customer unavailable,Failed,1842.13,0.0,0.0
+JM-00589,2026-02-23,Prepaid,19374.75,Other urban,Urban,True,False,Courier E,1,Customer unavailable,Failed,2076.06,0.0,80.0
+JM-00590,2026-11-08,COD,85845.29,Lagos Mainland,Urban,True,True,Courier E,1,None,Delivered,1554.57,0.0,0.0
+JM-00591,2026-08-13,Prepaid,9549.15,Lagos Mainland,Urban,True,True,Courier D,1,Customer unavailable,Failed,1450.49,0.0,0.0
+JM-00592,2026-10-19,COD,29146.21,Lagos Mainland,Urban,True,False,Courier C,1,None,Delivered,2323.23,0.0,30.0
+JM-00593,2026-03-17,COD,33609.0,Ibadan,Urban,True,False,Courier E,1,None,Delivered,1999.05,0.0,30.0
+JM-00594,2026-09-28,COD,67145.22,Lagos Mainland,Urban,True,True,Courier D,1,None,Delivered,2054.46,0.0,50.0
+JM-00595,2026-10-14,Prepaid,12859.97,Lagos Mainland,Urban,True,True,Courier C,1,Customer refusal,Customer refused,2345.86,0.0,80.0
+JM-00596,2026-05-22,Prepaid,33691.91,Ibadan,Urban,True,True,Courier C,1,None,Delivered,2139.01,0.0,30.0
+JM-00597,2026-03-27,Prepaid,45831.33,Port Harcourt,Urban,False,False,Courier E,1,Unable to locate address,Failed,1963.11,0.0,30.0
+JM-00598,2026-01-23,Prepaid,24922.24,Lagos Mainland,Urban,True,True,Courier E,1,Customer refusal,Customer refused,1800.59,0.0,30.0
+JM-00599,2026-07-17,Prepaid,11697.25,Peri-urban,Peri-urban,False,True,Courier D,1,Incorrect/incomplete address,Failed,2129.0,0.0,30.0
+JM-00600,2026-10-30,Prepaid,14261.02,Port Harcourt,Urban,True,True,Courier A,1,None,Delivered,1350.63,0.0,30.0
+JM-00601,2026-04-02,COD,18141.91,Rural,Rural,True,True,Courier B,1,None,Delivered,1552.5,0.0,50.0
+JM-00602,2026-08-12,COD,24214.6,Lagos Island,Urban,True,False,Courier A,1,None,Delivered,2306.99,0.0,30.0
+JM-00603,2026-03-22,COD,9151.59,Lagos Island,Urban,True,False,Courier B,1,Customer unavailable,Failed,2322.71,0.0,80.0
+JM-00604,2026-08-29,COD,18216.42,Peri-urban,Peri-urban,True,True,Courier A,1,None,Delivered,1653.26,0.0,50.0
+JM-00605,2026-07-23,Prepaid,41261.79,Kano,Urban,True,True,Courier B,1,None,Delivered,2139.47,0.0,50.0
+JM-00606,2026-01-11,Prepaid,10294.66,Rural,Rural,True,True,Courier E,1,None,Delivered,2341.31,0.0,120.0
+JM-00607,2026-12-01,COD,67139.59,Port Harcourt,Urban,True,False,Courier E,1,Customer unavailable,Failed,1448.69,0.0,50.0
+JM-00608,2026-04-13,COD,25699.95,Lagos Island,Urban,True,True,Courier A,1,None,Delivered,2058.89,0.0,0.0
+JM-00609,2026-05-18,COD,80112.14,Lagos Mainland,Urban,False,True,Courier B,2,Recovered after redelivery,Delivered,705.46,713.73,80.0
+JM-00610,2026-08-06,COD,43385.01,Peri-urban,Peri-urban,True,True,Courier A,1,Customer unavailable,Delivered,2205.69,0.0,50.0
+JM-00611,2026-01-08,COD,65706.5,Lagos Mainland,Urban,True,True,Courier D,1,None,Delivered,1893.64,0.0,0.0
+JM-00612,2026-04-08,COD,18740.27,Lagos Island,Urban,True,True,Courier A,1,None,Delivered,1416.14,0.0,50.0
+JM-00613,2026-10-23,Prepaid,46999.54,Ibadan,Urban,True,True,Courier D,1,Courier delay,Failed,2231.82,0.0,120.0
+JM-00614,2026-04-25,Prepaid,179883.46,Lagos Mainland,Urban,True,True,Courier C,1,None,Delivered,2394.23,0.0,50.0
+JM-00615,2026-10-04,COD,30034.59,Lagos Island,Urban,True,True,Courier A,1,Customer refusal,Customer refused,2383.35,0.0,30.0
+JM-00616,2026-06-10,COD,34762.59,Port Harcourt,Urban,True,False,Courier C,1,None,Delivered,2071.4,0.0,0.0
+JM-00617,2026-06-03,COD,71578.23,Ibadan,Urban,False,True,Courier B,1,Incorrect/incomplete address,Failed,998.95,0.0,0.0
+JM-00618,2026-05-01,COD,21382.18,Peri-urban,Peri-urban,True,False,Courier A,1,None,Delivered,1447.78,0.0,50.0
+JM-00619,2026-01-12,COD,23117.65,Abuja,Urban,True,True,Courier B,1,None,Delivered,2231.72,0.0,50.0
+JM-00620,2026-02-15,Prepaid,52973.64,Peri-urban,Peri-urban,False,True,Courier C,1,Incorrect/incomplete address,Failed,815.17,0.0,30.0
+JM-00621,2026-06-02,COD,5884.88,Lagos Island,Urban,True,True,Courier D,1,Customer unavailable,Failed,2428.96,0.0,50.0
+JM-00622,2026-11-18,Prepaid,22658.54,Lagos Island,Urban,True,True,Courier C,1,Courier delay,Delivered,1302.77,0.0,80.0
+JM-00623,2026-04-27,Prepaid,56922.74,Kano,Urban,True,True,Courier A,1,Customer refusal,Customer refused,1681.14,0.0,50.0
+JM-00624,2026-07-13,COD,3378.04,Abuja,Urban,True,True,Courier B,1,None,Delivered,1659.45,0.0,80.0
+JM-00625,2026-04-20,Prepaid,19826.75,Port Harcourt,Urban,True,True,Courier D,1,None,Delivered,1755.49,0.0,50.0
+JM-00626,2026-04-02,COD,28402.19,Lagos Mainland,Urban,True,True,Courier D,1,None,Delivered,1699.95,0.0,80.0
+JM-00627,2026-04-24,COD,33341.11,Rural,Rural,True,True,Courier A,1,None,Delivered,1904.95,0.0,50.0
+JM-00628,2026-08-05,Prepaid,15431.85,Lagos Island,Urban,False,True,Courier A,1,Incorrect/incomplete address,Failed,1877.94,0.0,120.0
+JM-00629,2026-05-15,COD,2893.57,Other urban,Urban,True,False,Courier B,2,Customer unavailable,Failed,2034.0,1192.01,0.0
+JM-00630,2026-07-13,COD,19870.38,Abuja,Urban,True,True,Courier D,1,None,Delivered,1474.76,0.0,80.0
+JM-00631,2026-02-07,COD,40721.26,Lagos Mainland,Urban,True,True,Courier B,1,None,Delivered,1317.04,0.0,50.0
+JM-00632,2026-02-11,COD,15532.49,Abuja,Urban,True,True,Courier C,1,None,Delivered,1130.23,0.0,30.0
+JM-00633,2026-01-22,COD,17021.01,Port Harcourt,Urban,True,True,Courier E,1,None,Delivered,2480.89,0.0,80.0
+JM-00634,2026-02-04,COD,5250.82,Abuja,Urban,True,True,Courier E,1,Customer unavailable,Failed,2459.94,0.0,0.0
+JM-00635,2026-08-22,COD,6031.65,Lagos Island,Urban,True,True,Courier D,1,None,Delivered,2116.18,0.0,120.0
+JM-00636,2026-11-06,COD,7892.21,Rural,Rural,True,True,Courier E,1,None,Delivered,1941.61,0.0,30.0
+JM-00637,2026-06-20,COD,21772.37,Lagos Mainland,Urban,True,True,Courier C,1,None,Delivered,2433.06,0.0,0.0
+JM-00638,2026-10-23,COD,70260.04,Rural,Rural,True,True,Courier B,1,None,Delivered,828.91,0.0,50.0
+JM-00639,2026-05-09,Prepaid,7717.19,Lagos Mainland,Urban,True,True,Courier E,1,None,Delivered,2059.09,0.0,120.0
+JM-00640,2026-02-17,Prepaid,52373.92,Ibadan,Urban,True,True,Courier E,1,None,Delivered,2427.34,0.0,30.0
+JM-00641,2026-07-09,COD,38495.88,Abuja,Urban,True,True,Courier E,1,None,Delivered,1777.98,0.0,80.0
+JM-00642,2026-01-01,COD,15399.57,Abuja,Urban,True,True,Courier D,1,None,Delivered,2540.75,0.0,80.0
+JM-00643,2026-07-20,COD,28628.8,Rural,Rural,True,True,Courier A,1,Courier delay,Failed,1189.54,0.0,80.0
+JM-00644,2026-01-30,Prepaid,127937.84,Port Harcourt,Urban,True,True,Courier E,1,None,Delivered,1837.46,0.0,120.0
+JM-00645,2026-01-01,Prepaid,43928.16,Port Harcourt,Urban,True,True,Courier B,1,Customer unavailable,Delivered,710.45,0.0,30.0
+JM-00646,2026-09-28,Prepaid,21062.48,Lagos Mainland,Urban,True,True,Courier D,1,Customer refusal,Customer refused,1617.14,0.0,30.0
+JM-00647,2026-10-29,COD,90717.51,Lagos Island,Urban,True,True,Courier E,1,Courier delay,Failed,1015.59,0.0,50.0
+JM-00648,2026-02-21,Prepaid,23323.81,Lagos Island,Urban,False,True,Courier D,2,Incorrect/incomplete address,Failed,1319.0,783.51,30.0
+JM-00649,2026-02-11,Prepaid,38941.58,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,1809.64,0.0,30.0
+JM-00650,2026-04-28,COD,20040.88,Lagos Mainland,Urban,True,True,Courier C,1,Customer refusal,Customer refused,2044.82,0.0,50.0
+JM-00651,2026-03-18,COD,23604.65,Kano,Urban,True,True,Courier E,1,Customer unavailable,Delivered,2237.19,0.0,30.0
+JM-00652,2026-05-10,COD,22684.13,Other urban,Urban,True,True,Courier E,1,None,Delivered,1790.18,0.0,50.0
+JM-00653,2026-04-23,Prepaid,16109.81,Other urban,Urban,True,True,Courier B,1,Customer unavailable,Failed,1786.61,0.0,120.0
+JM-00654,2026-08-24,COD,25691.7,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,1709.56,0.0,80.0
+JM-00655,2026-08-07,Prepaid,20573.85,Other urban,Urban,True,True,Courier B,1,Customer unavailable,Delivered,2350.04,0.0,30.0
+JM-00656,2026-01-09,COD,79413.56,Rural,Rural,False,True,Courier B,1,Incorrect/incomplete address,Failed,1985.87,0.0,30.0
+JM-00657,2026-08-27,COD,80203.1,Lagos Mainland,Urban,True,True,Courier B,1,Customer unavailable,Delivered,2075.55,0.0,0.0
+JM-00658,2026-02-17,Prepaid,9168.45,Other urban,Urban,True,True,Courier B,1,None,Delivered,2326.04,0.0,80.0
+JM-00659,2026-07-11,COD,15752.32,Rural,Rural,True,True,Courier A,1,None,Delivered,2064.07,0.0,80.0
+JM-00660,2026-05-01,COD,22598.92,Ibadan,Urban,True,True,Courier A,1,None,Delivered,2548.82,0.0,0.0
+JM-00661,2026-04-30,COD,18847.46,Peri-urban,Peri-urban,True,True,Courier B,1,Courier delay,Failed,1009.62,0.0,50.0
+JM-00662,2026-03-27,COD,13410.8,Port Harcourt,Urban,True,False,Courier D,1,Customer unavailable,Delivered,2015.85,0.0,80.0
+JM-00663,2026-05-15,COD,22728.86,Abuja,Urban,False,True,Courier E,1,Incorrect/incomplete address,Failed,1677.1,0.0,120.0
+JM-00664,2026-03-26,COD,33437.03,Kano,Urban,True,True,Courier D,1,None,Delivered,1076.47,0.0,30.0
+JM-00665,2026-04-17,COD,33812.54,Port Harcourt,Urban,True,True,Courier B,1,None,Delivered,1121.92,0.0,80.0
+JM-00666,2026-02-04,COD,14317.56,Abuja,Urban,True,True,Courier A,1,None,Delivered,2036.82,0.0,30.0
+JM-00667,2026-09-21,COD,4345.7,Other urban,Urban,True,True,Courier E,1,None,Delivered,2321.48,0.0,30.0
+JM-00668,2026-11-08,COD,11111.78,Ibadan,Urban,True,True,Courier D,1,Courier delay,Delivered,742.57,0.0,50.0
+JM-00669,2026-04-30,COD,41290.59,Ibadan,Urban,True,False,Courier D,1,None,Delivered,1154.91,0.0,120.0
+JM-00670,2026-02-19,COD,29284.31,Other urban,Urban,True,True,Courier D,1,Customer unavailable,Failed,2435.73,0.0,120.0
+JM-00671,2026-03-31,COD,10546.2,Other urban,Urban,True,True,Courier B,1,None,Delivered,2569.4,0.0,80.0
+JM-00672,2026-09-26,Prepaid,24945.94,Lagos Island,Urban,True,True,Courier D,1,None,Delivered,837.92,0.0,50.0
+JM-00673,2026-05-15,COD,24611.49,Other urban,Urban,True,True,Courier A,1,None,Delivered,2351.8,0.0,0.0
+JM-00674,2026-02-25,COD,11130.79,Port Harcourt,Urban,True,True,Courier E,1,None,Delivered,1514.64,0.0,120.0
+JM-00675,2026-08-09,COD,54552.1,Lagos Mainland,Urban,True,True,Courier B,1,None,Delivered,1627.68,0.0,0.0
+JM-00676,2026-07-08,COD,28374.83,Peri-urban,Peri-urban,False,True,Courier A,1,Incorrect/incomplete address,Failed,947.16,0.0,30.0
+JM-00677,2026-05-09,COD,70125.62,Lagos Island,Urban,True,True,Courier E,1,None,Delivered,1946.21,0.0,50.0
+JM-00678,2026-11-01,Prepaid,34620.53,Other urban,Urban,True,True,Courier C,1,Customer refusal,Customer refused,1266.61,0.0,120.0
+JM-00679,2026-01-27,COD,56475.14,Peri-urban,Peri-urban,True,True,Courier A,1,None,Delivered,1376.98,0.0,80.0
+JM-00680,2026-03-09,COD,57955.41,Rural,Rural,True,True,Courier B,1,Customer unavailable,Failed,1110.57,0.0,0.0
+JM-00681,2026-12-01,Prepaid,16671.07,Enugu,Urban,True,True,Courier D,1,None,Delivered,1310.48,0.0,80.0
+JM-00682,2026-09-01,COD,8544.08,Ibadan,Urban,True,True,Courier C,1,None,Delivered,1830.49,0.0,0.0
+JM-00683,2026-02-02,Prepaid,76876.59,Kano,Urban,True,True,Courier B,1,None,Delivered,1643.17,0.0,0.0
+JM-00684,2026-08-02,Prepaid,30339.7,Lagos Mainland,Urban,True,False,Courier D,1,None,Delivered,718.36,0.0,0.0
+JM-00685,2026-10-22,COD,12841.63,Abuja,Urban,True,False,Courier B,1,None,Delivered,791.9,0.0,80.0
+JM-00686,2026-09-03,COD,14012.68,Kano,Urban,True,True,Courier D,1,None,Delivered,1723.12,0.0,120.0
+JM-00687,2026-07-11,Prepaid,111463.93,Enugu,Urban,True,True,Courier A,1,Courier delay,Delivered,706.62,0.0,80.0
+JM-00688,2026-05-30,Prepaid,69904.73,Lagos Mainland,Urban,True,False,Courier B,1,None,Delivered,1612.27,0.0,50.0
+JM-00689,2026-07-04,COD,18328.26,Lagos Mainland,Urban,True,False,Courier A,1,None,Delivered,1202.21,0.0,120.0
+JM-00690,2026-08-31,COD,5647.28,Lagos Mainland,Urban,False,True,Courier A,1,Unable to locate address,Failed,1957.34,0.0,50.0
+JM-00691,2026-06-28,COD,8853.43,Lagos Island,Urban,True,True,Courier E,1,None,Delivered,1880.88,0.0,0.0
+JM-00692,2026-11-02,COD,15683.25,Ibadan,Urban,True,True,Courier C,1,None,Delivered,737.42,0.0,30.0
+JM-00693,2026-03-19,COD,10227.01,Lagos Island,Urban,True,True,Courier A,1,None,Delivered,1027.49,0.0,80.0
+JM-00694,2026-03-09,COD,32836.66,Lagos Island,Urban,True,False,Courier A,1,None,Delivered,2498.44,0.0,30.0
+JM-00695,2026-06-28,COD,8046.03,Abuja,Urban,True,True,Courier C,2,Courier delay,Failed,1266.83,537.99,80.0
+JM-00696,2026-01-30,COD,7822.96,Peri-urban,Peri-urban,False,False,Courier D,1,Incorrect/incomplete address,Failed,2379.35,0.0,30.0
+JM-00697,2026-11-15,COD,15908.75,Lagos Island,Urban,False,True,Courier A,2,Incorrect/incomplete address,Failed,753.3,365.41,120.0
+JM-00698,2026-09-05,Prepaid,33837.05,Lagos Mainland,Urban,True,True,Courier B,1,Customer refusal,Customer refused,1534.83,0.0,80.0
+JM-00699,2026-10-25,Prepaid,5333.46,Abuja,Urban,True,True,Courier E,1,None,Delivered,1840.0,0.0,0.0
+JM-00700,2026-01-20,COD,12528.34,Rural,Rural,False,False,Courier E,2,Incorrect/incomplete address,Failed,1969.05,702.97,80.0
+JM-00701,2026-10-10,Prepaid,12841.32,Abuja,Urban,True,True,Courier E,1,None,Delivered,962.32,0.0,120.0
+JM-00702,2026-07-29,Prepaid,16024.65,Lagos Island,Urban,True,False,Courier C,1,None,Delivered,921.02,0.0,50.0
+JM-00703,2026-01-11,COD,9611.07,Lagos Island,Urban,True,True,Courier A,1,None,Delivered,2019.05,0.0,0.0
+JM-00704,2026-06-09,COD,48385.3,Lagos Island,Urban,True,False,Courier B,1,None,Delivered,2147.35,0.0,30.0
+JM-00705,2026-11-29,Prepaid,29211.08,Other urban,Urban,True,True,Courier A,1,None,Delivered,1556.66,0.0,80.0
+JM-00706,2026-04-01,COD,24063.09,Abuja,Urban,False,True,Courier D,1,Incorrect/incomplete address,Failed,2530.95,0.0,30.0
+JM-00707,2026-10-12,Prepaid,5508.77,Peri-urban,Peri-urban,True,True,Courier C,1,Courier delay,Failed,1410.69,0.0,50.0
+JM-00708,2026-03-13,COD,26183.04,Lagos Island,Urban,True,True,Courier B,1,None,Delivered,1797.53,0.0,0.0
+JM-00709,2026-06-20,COD,45267.35,Lagos Mainland,Urban,True,True,Courier D,1,None,Delivered,1965.65,0.0,0.0
+JM-00710,2026-06-03,COD,67325.32,Other urban,Urban,True,True,Courier C,1,None,Delivered,1072.63,0.0,50.0
+JM-00711,2026-02-09,COD,30939.71,Peri-urban,Peri-urban,False,True,Courier E,1,Incorrect/incomplete address,Failed,1532.51,0.0,0.0
+JM-00712,2026-07-17,Prepaid,18599.61,Lagos Mainland,Urban,True,True,Courier B,1,Courier delay,Failed,2430.62,0.0,120.0
+JM-00713,2026-09-29,COD,15391.55,Other urban,Urban,True,True,Courier C,1,None,Delivered,2312.59,0.0,120.0
+JM-00714,2026-08-16,COD,33382.71,Peri-urban,Peri-urban,True,True,Courier C,1,None,Delivered,1906.17,0.0,30.0
+JM-00715,2026-01-18,Prepaid,21704.07,Lagos Island,Urban,False,True,Courier C,1,Unable to locate address,Failed,1512.45,0.0,50.0
+JM-00716,2026-10-15,COD,52030.22,Peri-urban,Peri-urban,True,True,Courier B,1,None,Delivered,2016.96,0.0,120.0
+JM-00717,2026-03-01,COD,7247.21,Peri-urban,Peri-urban,True,True,Courier E,1,None,Delivered,1162.12,0.0,120.0
+JM-00718,2026-06-24,COD,53368.41,Abuja,Urban,True,True,Courier E,1,None,Delivered,1344.91,0.0,80.0
+JM-00719,2026-03-25,COD,19449.32,Rural,Rural,True,True,Courier D,1,None,Delivered,1952.72,0.0,30.0
+JM-00720,2026-05-28,COD,15347.13,Port Harcourt,Urban,True,True,Courier E,1,None,Delivered,2228.27,0.0,0.0
+JM-00721,2026-07-22,Prepaid,11875.44,Lagos Mainland,Urban,True,True,Courier B,1,None,Delivered,2108.59,0.0,30.0
+JM-00722,2026-06-01,COD,35415.34,Peri-urban,Peri-urban,True,True,Courier B,1,None,Delivered,2036.05,0.0,30.0
+JM-00723,2026-09-23,Prepaid,14664.82,Ibadan,Urban,True,True,Courier D,1,None,Delivered,2108.27,0.0,80.0
+JM-00724,2026-11-29,COD,8417.7,Lagos Island,Urban,True,True,Courier D,1,None,Delivered,1196.49,0.0,0.0
+JM-00725,2026-11-22,COD,7047.66,Lagos Island,Urban,True,True,Courier A,1,None,Delivered,1325.88,0.0,80.0
+JM-00726,2026-05-22,COD,13957.03,Lagos Island,Urban,True,True,Courier D,1,Customer refusal,Customer refused,984.41,0.0,0.0
+JM-00727,2026-04-13,COD,82218.95,Abuja,Urban,True,False,Courier E,1,Customer refusal,Customer refused,1959.11,0.0,50.0
+JM-00728,2026-05-25,COD,51059.83,Lagos Mainland,Urban,True,True,Courier E,1,None,Delivered,2410.91,0.0,120.0
+JM-00729,2026-08-07,Prepaid,67321.07,Rural,Rural,False,True,Courier C,2,Recovered after redelivery,Delivered,1051.47,724.32,30.0
+JM-00730,2026-09-17,COD,33722.76,Enugu,Urban,True,True,Courier A,1,None,Delivered,1108.16,0.0,30.0
+JM-00731,2026-11-09,COD,25327.9,Kano,Urban,True,True,Courier D,1,None,Delivered,1945.05,0.0,80.0
+JM-00732,2026-08-25,COD,14274.69,Peri-urban,Peri-urban,True,True,Courier D,1,Customer unavailable,Delivered,1192.93,0.0,0.0
+JM-00733,2026-10-12,Prepaid,18375.47,Enugu,Urban,True,True,Courier C,1,Courier delay,Failed,1697.4,0.0,80.0
+JM-00734,2026-07-21,Prepaid,9538.1,Other urban,Urban,False,False,Courier A,2,Unable to locate address,Failed,1083.78,1153.21,80.0
+JM-00735,2026-01-19,COD,11228.04,Rural,Rural,True,False,Courier C,1,Customer unavailable,Failed,2508.94,0.0,120.0
+JM-00736,2026-02-19,COD,29227.03,Peri-urban,Peri-urban,True,True,Courier C,1,None,Delivered,2535.26,0.0,50.0
+JM-00737,2026-09-13,COD,62606.0,Enugu,Urban,True,True,Courier C,1,None,Delivered,1071.05,0.0,50.0
+JM-00738,2026-01-06,COD,103987.75,Rural,Rural,True,True,Courier B,1,None,Delivered,1393.18,0.0,50.0
+JM-00739,2026-06-14,COD,22210.99,Ibadan,Urban,True,True,Courier A,1,Courier delay,Failed,2296.5,0.0,120.0
+JM-00740,2026-09-15,COD,107867.33,Peri-urban,Peri-urban,False,True,Courier C,2,Unable to locate address,Failed,1818.44,840.57,120.0
+JM-00741,2026-07-02,Prepaid,21238.51,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,942.24,0.0,50.0
+JM-00742,2026-09-10,Prepaid,16179.48,Lagos Island,Urban,True,True,Courier C,1,None,Delivered,1160.8,0.0,0.0
+JM-00743,2026-07-13,Prepaid,13874.9,Rural,Rural,True,True,Courier D,1,Courier delay,Delivered,1028.67,0.0,50.0
+JM-00744,2026-04-28,COD,40016.13,Lagos Island,Urban,True,False,Courier C,1,Courier delay,Failed,2469.95,0.0,50.0
+JM-00745,2026-01-09,COD,9449.09,Lagos Mainland,Urban,True,True,Courier C,1,None,Delivered,1844.17,0.0,50.0
+JM-00746,2026-04-23,Prepaid,120838.4,Lagos Mainland,Urban,True,False,Courier B,1,None,Delivered,1414.92,0.0,80.0
+JM-00747,2026-05-21,Prepaid,80984.97,Ibadan,Urban,False,True,Courier C,1,Incorrect/incomplete address,Failed,2415.37,0.0,0.0
+JM-00748,2026-04-11,COD,32743.59,Other urban,Urban,True,True,Courier E,1,None,Delivered,1238.42,0.0,30.0
+JM-00749,2026-10-04,COD,75586.07,Abuja,Urban,True,True,Courier A,1,Courier delay,Failed,2382.74,0.0,30.0
+JM-00750,2026-04-13,Prepaid,9706.96,Rural,Rural,True,True,Courier D,1,None,Delivered,1424.64,0.0,30.0
+JM-00751,2026-11-20,Prepaid,36099.71,Kano,Urban,True,True,Courier E,1,None,Delivered,843.47,0.0,120.0
+JM-00752,2026-06-29,COD,28810.69,Kano,Urban,True,True,Courier E,1,None,Delivered,2464.35,0.0,30.0
+JM-00753,2026-10-12,COD,7654.13,Abuja,Urban,True,True,Courier E,1,None,Delivered,1686.38,0.0,80.0
+JM-00754,2026-11-30,COD,15705.75,Lagos Mainland,Urban,True,False,Courier D,1,None,Delivered,1455.75,0.0,30.0
+JM-00755,2026-08-12,COD,8779.03,Abuja,Urban,True,False,Courier D,2,Customer unavailable,Failed,1487.39,1040.17,120.0
+JM-00756,2026-05-26,COD,43758.94,Other urban,Urban,True,True,Courier B,1,Customer refusal,Customer refused,1138.64,0.0,80.0
+JM-00757,2026-11-07,Prepaid,7801.84,Lagos Mainland,Urban,True,True,Courier E,1,None,Delivered,812.37,0.0,0.0
+JM-00758,2026-02-13,COD,50294.12,Rural,Rural,True,True,Courier E,1,Courier delay,Failed,2088.0,0.0,0.0
+JM-00759,2026-09-12,Prepaid,62002.79,Other urban,Urban,True,True,Courier D,1,None,Delivered,2272.27,0.0,50.0
+JM-00760,2026-04-18,Prepaid,35438.24,Kano,Urban,True,True,Courier E,1,None,Delivered,2079.66,0.0,120.0
+JM-00761,2026-04-18,COD,34991.15,Lagos Mainland,Urban,True,False,Courier D,1,None,Delivered,1657.94,0.0,50.0
+JM-00762,2026-09-07,COD,16287.88,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,2007.48,0.0,0.0
+JM-00763,2026-08-25,COD,14750.76,Abuja,Urban,True,True,Courier E,1,None,Delivered,2129.46,0.0,120.0
+JM-00764,2026-06-20,COD,3570.88,Enugu,Urban,False,False,Courier A,1,Incorrect/incomplete address,Failed,2445.61,0.0,50.0
+JM-00765,2026-01-22,COD,38810.72,Peri-urban,Peri-urban,True,True,Courier E,1,None,Delivered,2028.8,0.0,0.0
+JM-00766,2026-04-11,COD,11939.5,Other urban,Urban,True,True,Courier C,1,None,Delivered,908.1,0.0,120.0
+JM-00767,2026-04-29,Prepaid,33753.94,Abuja,Urban,True,True,Courier E,1,None,Delivered,967.66,0.0,0.0
+JM-00768,2026-10-07,Prepaid,19289.04,Lagos Island,Urban,True,True,Courier A,1,None,Delivered,2401.53,0.0,0.0
+JM-00769,2026-07-05,COD,14316.24,Lagos Mainland,Urban,True,True,Courier B,1,Customer unavailable,Delivered,1335.22,0.0,30.0
+JM-00770,2026-05-23,COD,12840.25,Abuja,Urban,True,True,Courier A,1,None,Delivered,1503.64,0.0,50.0
+JM-00771,2026-05-10,COD,6566.97,Port Harcourt,Urban,True,True,Courier B,1,None,Delivered,1775.28,0.0,0.0
+JM-00772,2026-10-24,COD,33564.66,Abuja,Urban,True,True,Courier D,1,Customer refusal,Customer refused,1657.2,0.0,80.0
+JM-00773,2026-03-05,COD,31983.18,Lagos Mainland,Urban,False,False,Courier B,1,Incorrect/incomplete address,Failed,1650.31,0.0,30.0
+JM-00774,2026-08-07,COD,8376.08,Lagos Mainland,Urban,False,False,Courier D,2,Incorrect/incomplete address,Failed,1351.09,818.75,120.0
+JM-00775,2026-01-09,COD,7965.38,Other urban,Urban,True,True,Courier B,1,None,Delivered,2189.63,0.0,30.0
+JM-00776,2026-09-17,Prepaid,29974.78,Other urban,Urban,True,True,Courier C,1,None,Delivered,1524.46,0.0,0.0
+JM-00777,2026-02-21,COD,10855.65,Enugu,Urban,False,True,Courier E,2,Incorrect/incomplete address,Failed,1945.88,818.72,0.0
+JM-00778,2026-09-11,COD,6866.71,Kano,Urban,True,True,Courier E,1,None,Delivered,1551.42,0.0,30.0
+JM-00779,2026-09-23,COD,31593.11,Other urban,Urban,True,True,Courier C,1,None,Delivered,736.51,0.0,120.0
+JM-00780,2026-04-25,COD,18755.49,Other urban,Urban,True,False,Courier A,1,Courier delay,Delivered,2470.23,0.0,30.0
+JM-00781,2026-11-03,Prepaid,71277.89,Abuja,Urban,True,True,Courier A,1,Customer unavailable,Failed,1007.68,0.0,120.0
+JM-00782,2026-09-18,COD,27887.85,Enugu,Urban,True,False,Courier C,1,None,Delivered,2524.04,0.0,50.0
+JM-00783,2026-02-05,COD,12025.39,Abuja,Urban,True,True,Courier A,1,Customer refusal,Customer refused,1489.28,0.0,30.0
+JM-00784,2026-08-01,Prepaid,14416.22,Other urban,Urban,True,True,Courier A,2,Customer unavailable,Failed,911.63,1156.58,30.0
+JM-00785,2026-11-23,COD,52833.99,Lagos Island,Urban,True,True,Courier E,1,None,Delivered,1747.05,0.0,120.0
+JM-00786,2026-10-20,COD,27313.14,Kano,Urban,True,True,Courier D,1,None,Delivered,1269.94,0.0,80.0
+JM-00787,2026-05-20,COD,4280.14,Peri-urban,Peri-urban,False,True,Courier C,1,Incorrect/incomplete address,Failed,2208.67,0.0,30.0
+JM-00788,2026-06-02,Prepaid,27446.41,Rural,Rural,False,True,Courier D,1,Incorrect/incomplete address,Failed,1387.04,0.0,50.0
+JM-00789,2026-05-27,COD,93199.53,Ibadan,Urban,True,True,Courier B,1,None,Delivered,782.69,0.0,30.0
+JM-00790,2026-09-13,COD,16814.45,Port Harcourt,Urban,True,True,Courier E,1,None,Delivered,1268.02,0.0,0.0
+JM-00791,2026-03-29,COD,15386.52,Rural,Rural,True,True,Courier D,1,Courier delay,Delivered,1921.34,0.0,120.0
+JM-00792,2026-02-13,COD,39820.5,Lagos Island,Urban,True,True,Courier A,1,None,Delivered,1991.13,0.0,0.0
+JM-00793,2026-10-17,COD,27336.59,Abuja,Urban,True,True,Courier E,1,None,Delivered,1910.5,0.0,50.0
+JM-00794,2026-03-06,COD,25870.03,Port Harcourt,Urban,True,True,Courier A,1,None,Delivered,1310.7,0.0,30.0
+JM-00795,2026-04-18,Prepaid,60011.32,Abuja,Urban,True,True,Courier B,1,None,Delivered,1353.26,0.0,30.0
+JM-00796,2026-10-13,COD,10175.94,Lagos Mainland,Urban,True,True,Courier B,1,Customer refusal,Customer refused,1947.45,0.0,0.0
+JM-00797,2026-04-28,Prepaid,8042.58,Port Harcourt,Urban,True,True,Courier A,1,None,Delivered,2085.05,0.0,0.0
+JM-00798,2026-09-04,Prepaid,67966.25,Kano,Urban,True,True,Courier D,1,None,Delivered,2184.07,0.0,0.0
+JM-00799,2026-01-04,COD,51791.38,Lagos Mainland,Urban,True,True,Courier A,1,Courier delay,Failed,1381.16,0.0,50.0
+JM-00800,2026-07-09,COD,18338.35,Lagos Island,Urban,True,True,Courier A,1,None,Delivered,767.37,0.0,0.0
+JM-00801,2026-01-02,Prepaid,22864.71,Abuja,Urban,True,True,Courier B,1,Courier delay,Failed,775.29,0.0,50.0
+JM-00802,2026-11-15,Prepaid,22080.81,Port Harcourt,Urban,True,False,Courier E,1,None,Delivered,1124.37,0.0,30.0
+JM-00803,2026-06-30,COD,141006.83,Ibadan,Urban,True,True,Courier D,1,None,Delivered,716.16,0.0,80.0
+JM-00804,2026-06-24,Prepaid,54612.14,Lagos Mainland,Urban,True,True,Courier D,1,None,Delivered,1486.44,0.0,80.0
+JM-00805,2026-02-25,Prepaid,23675.5,Other urban,Urban,True,True,Courier C,1,None,Delivered,893.07,0.0,120.0
+JM-00806,2026-06-15,COD,15213.84,Kano,Urban,True,False,Courier B,2,Customer unavailable,Failed,1983.95,502.67,80.0
+JM-00807,2026-02-22,Prepaid,5035.51,Port Harcourt,Urban,True,True,Courier C,1,None,Delivered,1139.11,0.0,30.0
+JM-00808,2026-05-07,COD,9001.51,Kano,Urban,True,False,Courier D,1,None,Delivered,1607.11,0.0,50.0
+JM-00809,2026-02-12,COD,18918.19,Ibadan,Urban,True,True,Courier D,1,None,Delivered,744.92,0.0,0.0
+JM-00810,2026-03-13,Prepaid,52650.44,Peri-urban,Peri-urban,False,True,Courier D,2,Incorrect/incomplete address,Failed,2402.93,676.56,80.0
+JM-00811,2026-08-30,COD,2500.0,Abuja,Urban,True,False,Courier A,1,Customer unavailable,Delivered,821.96,0.0,80.0
+JM-00812,2026-01-07,COD,19164.38,Lagos Island,Urban,True,True,Courier C,1,None,Delivered,961.05,0.0,0.0
+JM-00813,2026-07-18,COD,26583.75,Lagos Mainland,Urban,True,False,Courier B,1,None,Delivered,984.89,0.0,30.0
+JM-00814,2026-11-21,COD,18004.21,Ibadan,Urban,True,False,Courier A,1,Customer unavailable,Failed,1832.33,0.0,120.0
+JM-00815,2026-08-06,COD,16712.26,Lagos Island,Urban,True,True,Courier C,1,None,Delivered,2170.6,0.0,30.0
+JM-00816,2026-02-10,Prepaid,38677.95,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,1649.43,0.0,0.0
+JM-00817,2026-09-20,COD,7982.83,Lagos Mainland,Urban,True,True,Courier B,1,None,Delivered,1447.83,0.0,50.0
+JM-00818,2026-04-23,COD,34341.0,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,1153.95,0.0,120.0
+JM-00819,2026-06-17,Prepaid,7918.86,Abuja,Urban,True,True,Courier B,1,None,Delivered,1201.49,0.0,80.0
+JM-00820,2026-03-26,Prepaid,8030.11,Lagos Mainland,Urban,True,True,Courier C,1,Courier delay,Failed,2529.33,0.0,80.0
+JM-00821,2026-11-19,COD,122654.34,Abuja,Urban,True,True,Courier C,1,None,Delivered,733.84,0.0,50.0
+JM-00822,2026-10-31,COD,45101.01,Peri-urban,Peri-urban,True,True,Courier C,1,None,Delivered,1552.39,0.0,80.0
+JM-00823,2026-06-09,COD,22160.65,Lagos Mainland,Urban,True,False,Courier D,1,None,Delivered,704.63,0.0,80.0
+JM-00824,2026-06-09,COD,96554.94,Lagos Mainland,Urban,True,True,Courier D,2,Courier delay,Failed,1441.34,1053.32,120.0
+JM-00825,2026-08-29,COD,27044.0,Lagos Island,Urban,True,False,Courier D,1,None,Delivered,1913.51,0.0,120.0
+JM-00826,2026-09-21,Prepaid,35013.12,Ibadan,Urban,False,True,Courier E,1,Incorrect/incomplete address,Failed,1513.57,0.0,30.0
+JM-00827,2026-10-20,Prepaid,78029.58,Peri-urban,Peri-urban,False,True,Courier D,1,Incorrect/incomplete address,Failed,2040.36,0.0,120.0
+JM-00828,2026-02-21,Prepaid,16950.94,Ibadan,Urban,True,True,Courier A,1,Customer refusal,Customer refused,1936.21,0.0,120.0
+JM-00829,2026-11-01,Prepaid,31727.82,Abuja,Urban,True,False,Courier D,1,None,Delivered,2145.77,0.0,0.0
+JM-00830,2026-10-21,COD,38595.35,Lagos Island,Urban,False,True,Courier E,2,Incorrect/incomplete address,Failed,784.37,444.29,30.0
+JM-00831,2026-03-30,COD,64436.46,Lagos Mainland,Urban,True,True,Courier C,1,None,Delivered,869.47,0.0,30.0
+JM-00832,2026-06-14,Prepaid,58197.71,Peri-urban,Peri-urban,False,True,Courier C,2,Unable to locate address,Failed,2196.74,515.82,50.0
+JM-00833,2026-03-14,COD,44663.58,Ibadan,Urban,True,True,Courier D,1,None,Delivered,2108.5,0.0,50.0
+JM-00834,2026-01-05,Prepaid,14903.09,Other urban,Urban,True,True,Courier A,1,Customer unavailable,Failed,1205.97,0.0,0.0
+JM-00835,2026-02-14,COD,12102.23,Other urban,Urban,True,True,Courier B,1,None,Delivered,1577.09,0.0,0.0
+JM-00836,2026-04-25,Prepaid,14277.71,Ibadan,Urban,True,True,Courier B,1,None,Delivered,1553.28,0.0,30.0
+JM-00837,2026-06-08,COD,11533.34,Other urban,Urban,True,True,Courier D,1,None,Delivered,1778.56,0.0,120.0
+JM-00838,2026-05-13,COD,39549.5,Peri-urban,Peri-urban,False,True,Courier D,1,Incorrect/incomplete address,Failed,1934.18,0.0,30.0
+JM-00839,2026-08-21,Prepaid,34885.33,Lagos Island,Urban,True,True,Courier C,1,None,Delivered,977.06,0.0,80.0
+JM-00840,2026-03-14,COD,10455.52,Rural,Rural,True,True,Courier C,1,None,Delivered,1356.61,0.0,0.0
+JM-00841,2026-06-04,COD,51114.23,Abuja,Urban,True,False,Courier D,1,Courier delay,Failed,2345.08,0.0,0.0
+JM-00842,2026-05-20,COD,32266.39,Ibadan,Urban,True,True,Courier D,1,Courier delay,Failed,1004.34,0.0,0.0
+JM-00843,2026-01-13,Prepaid,90596.21,Peri-urban,Peri-urban,True,True,Courier B,2,Customer unavailable,Failed,2571.59,984.14,80.0
+JM-00844,2026-05-13,COD,4873.0,Other urban,Urban,True,True,Courier D,1,None,Delivered,1166.04,0.0,50.0
+JM-00845,2026-04-29,COD,10429.8,Lagos Mainland,Urban,False,True,Courier B,1,Incorrect/incomplete address,Failed,1166.51,0.0,30.0
+JM-00846,2026-01-06,COD,23800.35,Rural,Rural,True,True,Courier D,1,Customer refusal,Customer refused,1008.15,0.0,80.0
+JM-00847,2026-10-04,COD,70696.15,Rural,Rural,True,True,Courier E,1,None,Delivered,1441.6,0.0,120.0
+JM-00848,2026-08-09,COD,25310.35,Other urban,Urban,True,True,Courier A,1,None,Delivered,1261.27,0.0,120.0
+JM-00849,2026-06-07,COD,22627.45,Port Harcourt,Urban,True,True,Courier C,1,None,Delivered,1159.19,0.0,0.0
+JM-00850,2026-05-16,Prepaid,55543.13,Enugu,Urban,True,True,Courier B,1,None,Delivered,914.8,0.0,120.0
+JM-00851,2026-10-13,Prepaid,17258.49,Enugu,Urban,True,True,Courier D,1,None,Delivered,2138.03,0.0,120.0
+JM-00852,2026-03-18,COD,30374.91,Kano,Urban,True,True,Courier E,1,Customer refusal,Customer refused,1605.16,0.0,120.0
+JM-00853,2026-05-16,COD,31856.75,Lagos Mainland,Urban,True,True,Courier E,1,Courier delay,Delivered,2036.47,0.0,0.0
+JM-00854,2026-10-10,COD,89823.23,Lagos Mainland,Urban,False,True,Courier A,1,Incorrect/incomplete address,Failed,725.41,0.0,50.0
+JM-00855,2026-03-17,Prepaid,14591.47,Port Harcourt,Urban,True,True,Courier D,1,None,Delivered,1026.27,0.0,30.0
+JM-00856,2026-11-22,COD,30192.88,Peri-urban,Peri-urban,True,True,Courier E,1,None,Delivered,1707.27,0.0,50.0
+JM-00857,2026-01-16,COD,11443.79,Port Harcourt,Urban,True,True,Courier C,1,None,Delivered,2273.72,0.0,50.0
+JM-00858,2026-01-05,COD,29939.76,Ibadan,Urban,True,True,Courier C,1,None,Delivered,1459.3,0.0,50.0
+JM-00859,2026-04-27,Prepaid,19272.8,Other urban,Urban,True,True,Courier D,1,None,Delivered,2567.77,0.0,0.0
+JM-00860,2026-05-13,COD,16114.86,Ibadan,Urban,True,True,Courier D,1,None,Delivered,2251.53,0.0,80.0
+JM-00861,2026-11-21,Prepaid,23938.55,Other urban,Urban,True,True,Courier A,1,Customer refusal,Customer refused,1031.89,0.0,0.0
+JM-00862,2026-04-23,COD,16636.97,Lagos Mainland,Urban,True,False,Courier B,1,None,Delivered,1155.47,0.0,120.0
+JM-00863,2026-09-06,COD,53805.89,Lagos Island,Urban,True,True,Courier A,1,None,Delivered,2190.06,0.0,120.0
+JM-00864,2026-05-10,COD,18007.91,Kano,Urban,True,True,Courier D,1,None,Delivered,1927.4,0.0,80.0
+JM-00865,2026-07-07,COD,111731.83,Abuja,Urban,False,False,Courier D,2,Recovered after redelivery,Delivered,765.14,833.32,50.0
+JM-00866,2026-09-13,Prepaid,21281.33,Ibadan,Urban,True,True,Courier B,1,None,Delivered,1563.58,0.0,50.0
+JM-00867,2026-03-01,COD,16203.37,Other urban,Urban,True,True,Courier C,1,None,Delivered,1267.73,0.0,50.0
+JM-00868,2026-06-05,COD,24113.64,Lagos Mainland,Urban,True,True,Courier D,1,None,Delivered,1712.0,0.0,80.0
+JM-00869,2026-10-21,COD,34900.62,Lagos Mainland,Urban,True,False,Courier B,2,Recovered after redelivery,Delivered,1082.5,877.74,120.0
+JM-00870,2026-10-25,COD,8556.11,Lagos Mainland,Urban,True,True,Courier C,1,None,Delivered,1310.84,0.0,80.0
+JM-00871,2026-09-08,Prepaid,6950.06,Enugu,Urban,False,True,Courier D,2,Incorrect/incomplete address,Failed,1453.68,1154.84,0.0
+JM-00872,2026-09-01,COD,19359.1,Ibadan,Urban,True,True,Courier E,1,None,Delivered,1899.18,0.0,80.0
+JM-00873,2026-08-31,COD,21978.53,Lagos Mainland,Urban,True,True,Courier C,1,Courier delay,Failed,2234.04,0.0,50.0
+JM-00874,2026-10-01,Prepaid,10858.64,Peri-urban,Peri-urban,True,True,Courier A,1,None,Delivered,863.02,0.0,50.0
+JM-00875,2026-07-01,COD,12063.8,Ibadan,Urban,True,True,Courier B,1,None,Delivered,2442.9,0.0,120.0
+JM-00876,2026-01-09,COD,7619.33,Peri-urban,Peri-urban,True,False,Courier B,1,None,Delivered,1222.57,0.0,50.0
+JM-00877,2026-02-08,Prepaid,24738.16,Kano,Urban,True,False,Courier B,1,Customer unavailable,Failed,1390.39,0.0,30.0
+JM-00878,2026-05-30,COD,15476.39,Port Harcourt,Urban,True,True,Courier D,1,None,Delivered,2240.45,0.0,30.0
+JM-00879,2026-08-29,COD,10197.37,Lagos Island,Urban,True,True,Courier B,1,Courier delay,Failed,927.92,0.0,80.0
+JM-00880,2026-10-26,COD,38928.31,Enugu,Urban,True,False,Courier A,1,None,Delivered,960.27,0.0,80.0
+JM-00881,2026-06-12,COD,13258.5,Enugu,Urban,True,True,Courier B,1,None,Delivered,1727.79,0.0,0.0
+JM-00882,2026-03-09,Prepaid,26847.29,Lagos Mainland,Urban,True,False,Courier C,1,Customer refusal,Customer refused,2491.74,0.0,30.0
+JM-00883,2026-01-04,COD,151212.38,Enugu,Urban,True,True,Courier A,1,Courier delay,Delivered,1019.1,0.0,80.0
+JM-00884,2026-11-25,Prepaid,18550.67,Rural,Rural,True,True,Courier D,1,None,Delivered,2540.52,0.0,80.0
+JM-00885,2026-09-28,COD,19011.64,Lagos Mainland,Urban,True,True,Courier D,1,None,Delivered,977.46,0.0,120.0
+JM-00886,2026-10-25,Prepaid,100065.77,Lagos Island,Urban,True,True,Courier E,1,None,Delivered,1009.79,0.0,120.0
+JM-00887,2026-11-08,Prepaid,10570.01,Kano,Urban,True,True,Courier D,1,None,Delivered,1201.55,0.0,50.0
+JM-00888,2026-01-25,Prepaid,58696.68,Lagos Island,Urban,False,False,Courier E,2,Unable to locate address,Failed,907.61,852.04,50.0
+JM-00889,2026-11-17,COD,16042.64,Enugu,Urban,True,True,Courier E,1,None,Delivered,2328.09,0.0,80.0
+JM-00890,2026-03-24,COD,7672.43,Lagos Island,Urban,True,True,Courier E,1,Courier delay,Failed,991.0,0.0,50.0
+JM-00891,2026-04-13,COD,151830.15,Lagos Mainland,Urban,False,True,Courier C,2,Unable to locate address,Failed,2245.14,693.6,0.0
+JM-00892,2026-10-12,COD,5591.86,Other urban,Urban,True,True,Courier E,1,Customer unavailable,Delivered,1615.84,0.0,120.0
+JM-00893,2026-07-23,COD,8813.64,Abuja,Urban,True,True,Courier B,1,None,Delivered,2587.33,0.0,30.0
+JM-00894,2026-02-12,COD,17683.52,Lagos Island,Urban,True,True,Courier A,1,None,Delivered,1922.43,0.0,50.0
+JM-00895,2026-02-14,Prepaid,35572.86,Other urban,Urban,True,False,Courier D,1,None,Delivered,738.35,0.0,120.0
+JM-00896,2026-11-08,Prepaid,18675.0,Abuja,Urban,True,True,Courier D,1,Customer unavailable,Delivered,1560.02,0.0,30.0
+JM-00897,2026-05-06,COD,13702.44,Ibadan,Urban,True,True,Courier E,1,None,Delivered,2177.58,0.0,0.0
+JM-00898,2026-02-09,COD,16126.25,Lagos Island,Urban,True,True,Courier A,1,None,Delivered,1913.05,0.0,50.0
+JM-00899,2026-02-10,COD,8595.03,Lagos Mainland,Urban,True,True,Courier E,1,Courier delay,Failed,733.53,0.0,0.0
+JM-00900,2026-06-18,COD,35656.58,Lagos Island,Urban,True,True,Courier B,1,None,Delivered,807.64,0.0,80.0
+JM-00901,2026-01-19,Prepaid,49211.84,Port Harcourt,Urban,True,True,Courier D,1,None,Delivered,710.11,0.0,50.0
+JM-00902,2026-05-21,Prepaid,15799.54,Peri-urban,Peri-urban,True,True,Courier B,1,Customer unavailable,Delivered,1564.63,0.0,50.0
+JM-00903,2026-10-12,Prepaid,38117.27,Port Harcourt,Urban,True,True,Courier A,2,Courier delay,Failed,1830.25,530.31,120.0
+JM-00904,2026-07-23,COD,27752.26,Kano,Urban,True,True,Courier A,1,Customer unavailable,Failed,1000.77,0.0,30.0
+JM-00905,2026-06-17,COD,38138.17,Lagos Island,Urban,True,True,Courier A,1,None,Delivered,2459.13,0.0,80.0
+JM-00906,2026-08-28,COD,16810.94,Abuja,Urban,True,False,Courier A,1,Courier delay,Failed,1379.59,0.0,30.0
+JM-00907,2026-02-11,Prepaid,33210.29,Other urban,Urban,True,True,Courier D,1,None,Delivered,2345.4,0.0,30.0
+JM-00908,2026-11-19,COD,17103.44,Other urban,Urban,True,True,Courier D,2,Courier delay,Failed,2016.57,1132.82,80.0
+JM-00909,2026-08-26,COD,6157.29,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,2332.08,0.0,30.0
+JM-00910,2026-09-21,Prepaid,22422.91,Kano,Urban,True,True,Courier A,1,None,Delivered,1088.89,0.0,120.0
+JM-00911,2026-08-11,COD,35075.69,Ibadan,Urban,True,False,Courier D,1,Courier delay,Failed,1993.43,0.0,50.0
+JM-00912,2026-09-27,Prepaid,33084.88,Lagos Mainland,Urban,True,True,Courier C,1,None,Delivered,2194.09,0.0,30.0
+JM-00913,2026-07-31,COD,35811.84,Ibadan,Urban,True,True,Courier A,1,Customer unavailable,Delivered,2247.23,0.0,120.0
+JM-00914,2026-07-06,COD,5890.49,Enugu,Urban,True,True,Courier C,1,None,Delivered,2555.33,0.0,0.0
+JM-00915,2026-06-28,COD,7207.52,Lagos Island,Urban,True,True,Courier A,1,Customer unavailable,Delivered,1339.73,0.0,80.0
+JM-00916,2026-05-04,Prepaid,6461.45,Lagos Island,Urban,True,True,Courier D,1,Customer unavailable,Delivered,1854.42,0.0,50.0
+JM-00917,2026-04-08,Prepaid,12060.62,Rural,Rural,True,True,Courier B,1,None,Delivered,1376.3,0.0,120.0
+JM-00918,2026-08-24,COD,3286.98,Lagos Mainland,Urban,True,True,Courier C,1,None,Delivered,998.56,0.0,30.0
+JM-00919,2026-06-20,Prepaid,35132.06,Abuja,Urban,True,True,Courier A,1,Courier delay,Delivered,896.01,0.0,120.0
+JM-00920,2026-01-01,COD,46731.91,Other urban,Urban,True,True,Courier D,1,None,Delivered,2458.81,0.0,0.0
+JM-00921,2026-09-01,Prepaid,34077.71,Lagos Mainland,Urban,True,True,Courier E,1,Customer refusal,Customer refused,2403.52,0.0,120.0
+JM-00922,2026-08-28,COD,26122.05,Port Harcourt,Urban,True,True,Courier D,1,None,Delivered,1513.78,0.0,80.0
+JM-00923,2026-05-19,Prepaid,21830.58,Rural,Rural,True,True,Courier E,1,None,Delivered,1437.36,0.0,80.0
+JM-00924,2026-04-10,Prepaid,7571.91,Rural,Rural,False,True,Courier D,2,Recovered after redelivery,Delivered,1697.05,1121.16,0.0
+JM-00925,2026-02-28,Prepaid,18230.8,Abuja,Urban,True,True,Courier C,1,None,Delivered,1128.39,0.0,80.0
+JM-00926,2026-09-21,COD,14428.65,Rural,Rural,True,False,Courier A,1,None,Delivered,984.92,0.0,0.0
+JM-00927,2026-02-16,Prepaid,23407.49,Kano,Urban,True,False,Courier E,1,None,Delivered,2479.5,0.0,120.0
+JM-00928,2026-05-28,COD,15275.84,Kano,Urban,False,False,Courier E,1,Incorrect/incomplete address,Failed,719.96,0.0,120.0
+JM-00929,2026-01-25,Prepaid,31413.87,Abuja,Urban,True,True,Courier A,1,Customer unavailable,Failed,1273.86,0.0,30.0
+JM-00930,2026-04-15,COD,20036.62,Rural,Rural,False,True,Courier A,1,Incorrect/incomplete address,Failed,1994.55,0.0,80.0
+JM-00931,2026-02-16,COD,21083.02,Abuja,Urban,True,True,Courier E,1,None,Delivered,806.67,0.0,50.0
+JM-00932,2026-01-27,COD,26817.0,Kano,Urban,True,True,Courier C,1,None,Delivered,1303.98,0.0,80.0
+JM-00933,2026-02-06,COD,57490.42,Other urban,Urban,True,True,Courier A,1,None,Delivered,2396.29,0.0,0.0
+JM-00934,2026-06-08,COD,18974.11,Port Harcourt,Urban,True,True,Courier A,1,Customer unavailable,Delivered,1955.78,0.0,30.0
+JM-00935,2026-01-30,COD,52940.47,Peri-urban,Peri-urban,True,True,Courier D,1,None,Delivered,1116.68,0.0,0.0
+JM-00936,2026-10-28,COD,5868.84,Lagos Island,Urban,True,False,Courier E,2,Courier delay,Failed,1500.37,765.4,80.0
+JM-00937,2026-05-01,COD,19415.51,Enugu,Urban,True,True,Courier A,1,Courier delay,Failed,2037.65,0.0,30.0
+JM-00938,2026-09-07,COD,45066.13,Enugu,Urban,True,False,Courier C,1,None,Delivered,2076.32,0.0,80.0
+JM-00939,2026-09-13,COD,13762.16,Enugu,Urban,True,True,Courier E,1,None,Delivered,1173.74,0.0,80.0
+JM-00940,2026-07-08,COD,17783.5,Lagos Mainland,Urban,True,True,Courier E,1,None,Delivered,790.0,0.0,80.0
+JM-00941,2026-11-01,COD,38518.94,Abuja,Urban,True,False,Courier D,1,None,Delivered,2387.6,0.0,30.0
+JM-00942,2026-03-19,Prepaid,56186.08,Abuja,Urban,False,True,Courier C,1,Incorrect/incomplete address,Failed,2201.86,0.0,30.0
+JM-00943,2026-03-04,Prepaid,6538.3,Lagos Mainland,Urban,True,True,Courier C,1,None,Delivered,788.01,0.0,120.0
+JM-00944,2026-06-27,Prepaid,48527.38,Kano,Urban,False,True,Courier E,1,Unable to locate address,Failed,1279.91,0.0,0.0
+JM-00945,2026-09-05,Prepaid,8641.63,Other urban,Urban,True,True,Courier C,1,Customer refusal,Customer refused,1165.5,0.0,30.0
+JM-00946,2026-01-20,COD,12492.93,Kano,Urban,True,True,Courier C,1,None,Delivered,1628.21,0.0,0.0
+JM-00947,2026-06-20,Prepaid,80612.21,Ibadan,Urban,True,True,Courier A,1,None,Delivered,1699.38,0.0,120.0
+JM-00948,2026-01-20,COD,20898.59,Ibadan,Urban,True,True,Courier B,1,None,Delivered,1755.66,0.0,120.0
+JM-00949,2026-04-14,COD,16849.97,Lagos Island,Urban,True,False,Courier A,1,Customer refusal,Customer refused,734.54,0.0,120.0
+JM-00950,2026-03-28,Prepaid,16548.16,Abuja,Urban,True,True,Courier E,1,None,Delivered,2110.79,0.0,50.0
+JM-00951,2026-08-26,Prepaid,119012.59,Port Harcourt,Urban,True,True,Courier E,1,None,Delivered,1991.32,0.0,50.0
+JM-00952,2026-04-09,Prepaid,36761.64,Lagos Mainland,Urban,True,False,Courier A,1,Customer unavailable,Failed,2174.06,0.0,80.0
+JM-00953,2026-07-25,COD,24094.05,Ibadan,Urban,True,True,Courier C,1,Courier delay,Delivered,1285.63,0.0,0.0
+JM-00954,2026-07-18,COD,30874.43,Ibadan,Urban,True,False,Courier D,1,None,Delivered,802.93,0.0,50.0
+JM-00955,2026-06-19,Prepaid,43084.92,Abuja,Urban,False,True,Courier D,2,Incorrect/incomplete address,Failed,1929.66,576.94,80.0
+JM-00956,2026-11-21,COD,21063.13,Lagos Island,Urban,True,False,Courier C,1,Customer unavailable,Failed,1056.84,0.0,0.0
+JM-00957,2026-09-20,COD,49146.22,Abuja,Urban,True,True,Courier D,1,None,Delivered,1890.16,0.0,80.0
+JM-00958,2026-11-14,COD,30863.33,Port Harcourt,Urban,False,False,Courier B,2,Incorrect/incomplete address,Failed,768.24,1070.67,50.0
+JM-00959,2026-09-22,COD,18310.32,Lagos Island,Urban,True,False,Courier B,1,None,Delivered,1701.48,0.0,50.0
+JM-00960,2026-02-02,COD,5552.99,Abuja,Urban,True,True,Courier A,1,None,Delivered,1079.27,0.0,30.0
+JM-00961,2026-10-07,COD,8561.58,Port Harcourt,Urban,True,True,Courier D,1,Customer unavailable,Failed,1074.26,0.0,120.0
+JM-00962,2026-11-24,COD,38606.81,Rural,Rural,True,True,Courier E,2,Customer unavailable,Failed,1555.06,1157.57,30.0
+JM-00963,2026-08-10,Prepaid,88131.6,Abuja,Urban,True,True,Courier E,1,None,Delivered,1024.97,0.0,80.0
+JM-00964,2026-03-15,Prepaid,7542.4,Other urban,Urban,True,True,Courier D,1,None,Delivered,1474.1,0.0,0.0
+JM-00965,2026-11-15,COD,51443.06,Peri-urban,Peri-urban,True,True,Courier C,1,None,Delivered,1612.74,0.0,30.0
+JM-00966,2026-03-24,Prepaid,16137.32,Abuja,Urban,True,True,Courier E,1,Customer unavailable,Failed,1361.85,0.0,0.0
+JM-00967,2026-06-08,Prepaid,25119.62,Enugu,Urban,False,False,Courier B,2,Incorrect/incomplete address,Failed,1448.78,822.93,50.0
+JM-00968,2026-11-04,COD,7638.87,Peri-urban,Peri-urban,True,True,Courier C,1,None,Delivered,2301.44,0.0,120.0
+JM-00969,2026-05-25,COD,36399.69,Abuja,Urban,True,True,Courier B,1,None,Delivered,2475.41,0.0,50.0
+JM-00970,2026-09-05,COD,19399.53,Port Harcourt,Urban,True,True,Courier C,1,None,Delivered,2175.65,0.0,0.0
+JM-00971,2026-07-23,COD,7850.8,Abuja,Urban,True,True,Courier A,1,None,Delivered,820.16,0.0,0.0
+JM-00972,2026-03-16,COD,12163.79,Kano,Urban,True,True,Courier E,1,Customer unavailable,Delivered,2144.6,0.0,80.0
+JM-00973,2026-11-09,Prepaid,47609.96,Peri-urban,Peri-urban,True,True,Courier E,1,None,Delivered,1069.45,0.0,0.0
+JM-00974,2026-08-23,COD,21762.95,Lagos Mainland,Urban,True,True,Courier E,1,None,Delivered,2424.56,0.0,50.0
+JM-00975,2026-10-14,COD,7956.39,Ibadan,Urban,True,True,Courier B,1,None,Delivered,2580.87,0.0,30.0
+JM-00976,2026-10-21,COD,43609.51,Kano,Urban,True,True,Courier D,1,None,Delivered,2556.39,0.0,80.0
+JM-00977,2026-03-19,COD,6783.18,Kano,Urban,True,True,Courier A,1,None,Delivered,973.0,0.0,80.0
+JM-00978,2026-03-14,Prepaid,24350.01,Lagos Mainland,Urban,True,True,Courier B,1,Customer refusal,Customer refused,1123.91,0.0,80.0
+JM-00979,2026-03-07,COD,13673.98,Kano,Urban,True,True,Courier D,1,None,Delivered,2502.84,0.0,0.0
+JM-00980,2026-11-17,Prepaid,47353.29,Port Harcourt,Urban,True,True,Courier C,1,None,Delivered,1708.06,0.0,80.0
+JM-00981,2026-06-21,Prepaid,6038.98,Other urban,Urban,False,False,Courier C,1,Unable to locate address,Failed,1592.62,0.0,0.0
+JM-00982,2026-07-14,Prepaid,26976.18,Peri-urban,Peri-urban,True,True,Courier D,1,None,Delivered,1745.59,0.0,120.0
+JM-00983,2026-02-28,COD,48061.88,Kano,Urban,True,True,Courier E,1,None,Delivered,2156.46,0.0,0.0
+JM-00984,2026-01-26,COD,27767.95,Ibadan,Urban,True,True,Courier A,1,None,Delivered,2176.31,0.0,80.0
+JM-00985,2026-03-28,COD,12199.51,Peri-urban,Peri-urban,True,False,Courier C,1,None,Delivered,2070.66,0.0,80.0
+JM-00986,2026-05-11,Prepaid,34222.2,Rural,Rural,False,True,Courier B,1,Unable to locate address,Failed,1294.51,0.0,0.0
+JM-00987,2026-10-09,Prepaid,37926.02,Lagos Mainland,Urban,True,True,Courier C,1,None,Delivered,1052.05,0.0,120.0
+JM-00988,2026-03-16,Prepaid,23211.23,Lagos Mainland,Urban,True,True,Courier D,1,None,Delivered,1274.35,0.0,0.0
+JM-00989,2026-06-09,COD,14607.38,Abuja,Urban,True,False,Courier A,1,None,Delivered,1881.66,0.0,50.0
+JM-00990,2026-04-04,Prepaid,64346.93,Lagos Mainland,Urban,True,True,Courier B,1,Courier delay,Delivered,1693.84,0.0,120.0
+JM-00991,2026-11-11,COD,10402.97,Rural,Rural,True,True,Courier B,1,Customer unavailable,Failed,816.57,0.0,50.0
+JM-00992,2026-01-13,COD,11008.79,Ibadan,Urban,True,False,Courier C,1,None,Delivered,892.74,0.0,80.0
+JM-00993,2026-11-17,Prepaid,14479.02,Lagos Island,Urban,True,True,Courier E,1,None,Delivered,1235.99,0.0,0.0
+JM-00994,2026-07-24,COD,57358.94,Enugu,Urban,True,True,Courier D,1,Courier delay,Delivered,849.22,0.0,30.0
+JM-00995,2026-08-01,Prepaid,11705.1,Abuja,Urban,True,True,Courier C,1,None,Delivered,2421.06,0.0,80.0
+JM-00996,2026-03-16,Prepaid,19634.08,Lagos Island,Urban,True,True,Courier D,1,None,Delivered,1898.47,0.0,30.0
+JM-00997,2026-04-11,COD,62870.53,Enugu,Urban,True,True,Courier E,1,None,Delivered,763.14,0.0,0.0
+JM-00998,2026-01-18,Prepaid,70281.57,Enugu,Urban,True,False,Courier A,1,None,Delivered,1642.41,0.0,30.0
+JM-00999,2026-10-16,Prepaid,9011.06,Abuja,Urban,True,True,Courier D,1,None,Delivered,2314.85,0.0,0.0
+JM-01000,2026-04-14,COD,83205.96,Lagos Island,Urban,True,True,Courier B,1,None,Delivered,743.25,0.0,80.0
+JM-01001,2026-03-24,COD,13778.52,Lagos Island,Urban,True,True,Courier E,2,Courier delay,Failed,2049.7,856.57,30.0
+JM-01002,2026-02-15,Prepaid,8399.09,Kano,Urban,True,True,Courier D,1,Customer unavailable,Failed,1400.7,0.0,80.0
+JM-01003,2026-05-01,COD,8452.75,Lagos Mainland,Urban,False,False,Courier E,1,Unable to locate address,Failed,1439.16,0.0,120.0
+JM-01004,2026-08-06,COD,22135.54,Other urban,Urban,False,True,Courier A,2,Incorrect/incomplete address,Failed,2255.91,743.05,120.0
+JM-01005,2026-11-06,COD,46412.56,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,1634.57,0.0,30.0
+JM-01006,2026-10-04,COD,4438.14,Lagos Mainland,Urban,True,True,Courier E,1,Customer refusal,Customer refused,1468.79,0.0,80.0
+JM-01007,2026-04-04,Prepaid,32639.42,Ibadan,Urban,True,True,Courier C,1,None,Delivered,1798.66,0.0,0.0
+JM-01008,2026-05-14,COD,20096.94,Lagos Mainland,Urban,True,True,Courier B,1,None,Delivered,1857.45,0.0,120.0
+JM-01009,2026-04-28,COD,24647.42,Enugu,Urban,True,False,Courier C,1,None,Delivered,2225.37,0.0,50.0
+JM-01010,2026-07-25,Prepaid,8035.52,Peri-urban,Peri-urban,True,False,Courier A,1,None,Delivered,2320.56,0.0,50.0
+JM-01011,2026-05-16,COD,49847.43,Kano,Urban,True,True,Courier E,1,None,Delivered,2475.76,0.0,80.0
+JM-01012,2026-05-24,COD,36373.89,Other urban,Urban,True,False,Courier E,1,None,Delivered,2590.61,0.0,30.0
+JM-01013,2026-07-05,Prepaid,31886.01,Ibadan,Urban,True,True,Courier A,1,None,Delivered,2103.4,0.0,0.0
+JM-01014,2026-03-19,Prepaid,23563.49,Kano,Urban,True,True,Courier B,1,None,Delivered,1495.74,0.0,120.0
+JM-01015,2026-01-28,Prepaid,51305.44,Abuja,Urban,True,False,Courier C,1,None,Delivered,1233.92,0.0,30.0
+JM-01016,2026-05-20,Prepaid,26368.28,Abuja,Urban,True,True,Courier B,1,Customer unavailable,Delivered,2517.37,0.0,30.0
+JM-01017,2026-08-09,COD,26364.03,Abuja,Urban,True,True,Courier A,1,None,Delivered,1291.53,0.0,120.0
+JM-01018,2026-06-10,COD,9736.47,Enugu,Urban,True,True,Courier E,1,None,Delivered,2250.52,0.0,0.0
+JM-01019,2026-02-01,COD,15616.56,Lagos Island,Urban,True,False,Courier C,1,None,Delivered,1028.2,0.0,0.0
+JM-01020,2026-05-22,COD,132964.51,Port Harcourt,Urban,True,True,Courier D,1,Courier delay,Failed,1389.8,0.0,0.0
+JM-01021,2026-01-26,COD,24447.33,Port Harcourt,Urban,True,True,Courier E,1,None,Delivered,1123.4,0.0,0.0
+JM-01022,2026-06-22,COD,18737.67,Other urban,Urban,True,False,Courier A,1,None,Delivered,1610.16,0.0,120.0
+JM-01023,2026-02-17,COD,37638.17,Lagos Mainland,Urban,True,True,Courier D,1,Customer unavailable,Failed,2012.28,0.0,80.0
+JM-01024,2026-04-15,COD,22173.56,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,1058.26,0.0,30.0
+JM-01025,2026-01-03,COD,37479.53,Enugu,Urban,True,True,Courier E,1,None,Delivered,836.47,0.0,30.0
+JM-01026,2026-03-07,Prepaid,8894.35,Other urban,Urban,True,True,Courier D,1,None,Delivered,733.39,0.0,30.0
+JM-01027,2026-06-18,Prepaid,35379.82,Kano,Urban,True,False,Courier B,1,None,Delivered,922.85,0.0,80.0
+JM-01028,2026-03-14,COD,5940.73,Ibadan,Urban,True,True,Courier D,1,Courier delay,Delivered,1969.57,0.0,0.0
+JM-01029,2026-09-29,COD,46520.75,Lagos Mainland,Urban,True,True,Courier D,1,Courier delay,Delivered,1293.57,0.0,30.0
+JM-01030,2026-10-07,COD,22787.59,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,1613.72,0.0,0.0
+JM-01031,2026-09-08,COD,18419.21,Lagos Island,Urban,True,True,Courier C,2,Courier delay,Failed,1824.35,723.03,0.0
+JM-01032,2026-11-10,COD,35107.83,Enugu,Urban,True,True,Courier D,1,None,Delivered,1632.25,0.0,30.0
+JM-01033,2026-03-08,COD,10555.02,Lagos Mainland,Urban,True,True,Courier D,1,Customer unavailable,Failed,1626.5,0.0,0.0
+JM-01034,2026-03-17,Prepaid,13710.45,Ibadan,Urban,True,True,Courier B,1,None,Delivered,1052.54,0.0,0.0
+JM-01035,2026-04-29,COD,45919.18,Abuja,Urban,True,True,Courier E,1,Customer unavailable,Failed,874.28,0.0,30.0
+JM-01036,2026-04-09,COD,93331.21,Port Harcourt,Urban,True,False,Courier D,1,None,Delivered,1386.44,0.0,120.0
+JM-01037,2026-10-21,COD,156558.01,Lagos Mainland,Urban,True,True,Courier D,1,None,Delivered,2576.35,0.0,50.0
+JM-01038,2026-11-15,Prepaid,14670.84,Peri-urban,Peri-urban,True,False,Courier E,1,Courier delay,Failed,1034.05,0.0,50.0
+JM-01039,2026-03-24,COD,83367.52,Lagos Island,Urban,True,True,Courier E,1,None,Delivered,2333.62,0.0,80.0
+JM-01040,2026-11-20,Prepaid,14945.92,Abuja,Urban,True,False,Courier A,1,None,Delivered,901.87,0.0,50.0
+JM-01041,2026-07-25,COD,135361.45,Lagos Island,Urban,True,True,Courier C,1,None,Delivered,2023.66,0.0,120.0
+JM-01042,2026-09-04,COD,12758.87,Enugu,Urban,False,True,Courier C,1,Incorrect/incomplete address,Failed,1685.64,0.0,0.0
+JM-01043,2026-10-23,COD,87513.13,Peri-urban,Peri-urban,False,True,Courier D,1,Unable to locate address,Failed,2221.38,0.0,50.0
+JM-01044,2026-02-12,COD,42621.76,Other urban,Urban,True,False,Courier D,1,Courier delay,Delivered,1834.34,0.0,30.0
+JM-01045,2026-04-22,COD,11217.61,Lagos Mainland,Urban,True,True,Courier B,1,None,Delivered,1019.74,0.0,50.0
+JM-01046,2026-05-30,COD,6957.46,Abuja,Urban,True,False,Courier B,1,None,Delivered,2558.06,0.0,0.0
+JM-01047,2026-05-20,COD,19581.45,Other urban,Urban,True,True,Courier E,1,None,Delivered,1057.12,0.0,0.0
+JM-01048,2026-11-08,Prepaid,15043.52,Lagos Island,Urban,False,True,Courier A,2,Unable to locate address,Failed,1936.94,452.37,0.0
+JM-01049,2026-10-24,Prepaid,6977.84,Lagos Island,Urban,True,True,Courier D,1,Courier delay,Delivered,2310.66,0.0,30.0
+JM-01050,2026-09-03,COD,12565.24,Ibadan,Urban,True,False,Courier C,1,None,Delivered,1234.04,0.0,0.0
+JM-01051,2026-10-08,Prepaid,20528.79,Lagos Island,Urban,True,True,Courier B,1,None,Delivered,2124.33,0.0,30.0
+JM-01052,2026-08-17,COD,14464.65,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,2095.26,0.0,120.0
+JM-01053,2026-04-25,COD,9271.15,Abuja,Urban,True,True,Courier D,1,Courier delay,Failed,990.46,0.0,120.0
+JM-01054,2026-01-26,Prepaid,6970.59,Other urban,Urban,True,True,Courier E,1,None,Delivered,2354.17,0.0,120.0
+JM-01055,2026-02-27,Prepaid,27841.42,Lagos Mainland,Urban,True,True,Courier E,1,None,Delivered,2577.24,0.0,30.0
+JM-01056,2026-06-14,COD,14569.54,Abuja,Urban,True,True,Courier C,1,None,Delivered,2333.65,0.0,0.0
+JM-01057,2026-03-30,COD,4369.17,Lagos Mainland,Urban,True,True,Courier E,1,None,Delivered,1137.25,0.0,50.0
+JM-01058,2026-11-02,COD,5791.5,Abuja,Urban,True,False,Courier C,1,Customer unavailable,Delivered,1844.38,0.0,80.0
+JM-01059,2026-03-23,COD,40980.03,Ibadan,Urban,True,True,Courier B,1,None,Delivered,2234.02,0.0,120.0
+JM-01060,2026-03-28,COD,65041.09,Lagos Island,Urban,True,True,Courier E,1,None,Delivered,953.89,0.0,80.0
+JM-01061,2026-03-10,COD,9527.56,Peri-urban,Peri-urban,True,True,Courier D,1,None,Delivered,2312.85,0.0,120.0
+JM-01062,2026-03-16,COD,18345.29,Port Harcourt,Urban,True,True,Courier C,1,None,Delivered,2587.34,0.0,120.0
+JM-01063,2026-03-15,Prepaid,16692.46,Abuja,Urban,True,True,Courier E,1,None,Delivered,2150.77,0.0,120.0
+JM-01064,2026-03-21,Prepaid,6794.8,Abuja,Urban,True,True,Courier B,1,None,Delivered,2411.98,0.0,30.0
+JM-01065,2026-08-28,COD,15018.44,Kano,Urban,True,True,Courier D,1,Courier delay,Failed,2587.82,0.0,80.0
+JM-01066,2026-01-28,COD,27140.95,Lagos Island,Urban,True,True,Courier A,1,Courier delay,Failed,975.18,0.0,120.0
+JM-01067,2026-04-26,COD,17756.75,Abuja,Urban,True,True,Courier C,1,None,Delivered,1272.3,0.0,50.0
+JM-01068,2026-09-04,COD,32684.75,Rural,Rural,True,True,Courier B,1,None,Delivered,2169.4,0.0,50.0
+JM-01069,2026-05-16,Prepaid,10931.27,Enugu,Urban,True,True,Courier A,1,None,Delivered,1807.59,0.0,30.0
+JM-01070,2026-10-24,Prepaid,47929.14,Abuja,Urban,True,True,Courier B,1,None,Delivered,1944.54,0.0,30.0
+JM-01071,2026-05-10,Prepaid,13957.88,Lagos Mainland,Urban,True,True,Courier E,1,None,Delivered,2389.1,0.0,30.0
+JM-01072,2026-10-05,COD,25109.3,Kano,Urban,True,True,Courier C,2,Courier delay,Failed,1468.19,734.05,30.0
+JM-01073,2026-04-01,Prepaid,46627.56,Peri-urban,Peri-urban,False,True,Courier B,1,Incorrect/incomplete address,Failed,1079.93,0.0,80.0
+JM-01074,2026-09-20,Prepaid,37167.68,Lagos Mainland,Urban,True,False,Courier B,1,None,Delivered,1656.13,0.0,30.0
+JM-01075,2026-08-07,COD,20017.63,Lagos Island,Urban,True,True,Courier D,1,Customer unavailable,Failed,2301.1,0.0,120.0
+JM-01076,2026-09-10,Prepaid,14376.0,Lagos Mainland,Urban,False,True,Courier E,1,Incorrect/incomplete address,Failed,1561.87,0.0,0.0
+JM-01077,2026-11-20,Prepaid,8798.28,Enugu,Urban,True,True,Courier B,1,None,Delivered,2263.08,0.0,0.0
+JM-01078,2026-11-29,Prepaid,11055.57,Abuja,Urban,True,False,Courier E,1,None,Delivered,990.09,0.0,30.0
+JM-01079,2026-07-10,Prepaid,175404.42,Lagos Mainland,Urban,True,True,Courier E,1,Customer refusal,Customer refused,1358.41,0.0,30.0
+JM-01080,2026-08-12,COD,41797.34,Ibadan,Urban,True,True,Courier B,1,Customer unavailable,Failed,1123.22,0.0,0.0
+JM-01081,2026-01-09,COD,31671.4,Abuja,Urban,True,True,Courier C,2,Recovered after redelivery,Delivered,1707.12,841.14,0.0
+JM-01082,2026-11-18,COD,23014.04,Kano,Urban,True,True,Courier D,1,None,Delivered,1034.3,0.0,80.0
+JM-01083,2026-04-08,Prepaid,49619.12,Kano,Urban,True,True,Courier C,1,None,Delivered,2106.17,0.0,50.0
+JM-01084,2026-02-06,COD,23695.54,Kano,Urban,True,False,Courier D,1,Customer refusal,Customer refused,1623.77,0.0,120.0
+JM-01085,2026-09-21,COD,33020.95,Enugu,Urban,True,True,Courier A,1,None,Delivered,2021.53,0.0,80.0
+JM-01086,2026-07-22,COD,15705.82,Port Harcourt,Urban,True,True,Courier B,1,None,Delivered,1697.78,0.0,120.0
+JM-01087,2026-08-01,COD,23904.54,Peri-urban,Peri-urban,False,False,Courier E,1,Incorrect/incomplete address,Failed,1674.97,0.0,30.0
+JM-01088,2026-05-15,COD,21955.14,Lagos Island,Urban,True,False,Courier A,1,None,Delivered,1872.46,0.0,50.0
+JM-01089,2026-04-28,Prepaid,350000.0,Ibadan,Urban,True,True,Courier E,1,None,Delivered,773.52,0.0,30.0
+JM-01090,2026-09-28,COD,23757.26,Enugu,Urban,True,False,Courier D,1,Courier delay,Failed,1825.31,0.0,120.0
+JM-01091,2026-09-24,COD,17632.98,Rural,Rural,False,True,Courier B,1,Incorrect/incomplete address,Failed,2216.52,0.0,120.0
+JM-01092,2026-04-11,COD,23412.55,Lagos Mainland,Urban,True,False,Courier A,1,None,Delivered,1229.16,0.0,30.0
+JM-01093,2026-10-27,COD,13320.45,Enugu,Urban,True,True,Courier B,1,None,Delivered,2572.3,0.0,80.0
+JM-01094,2026-10-24,COD,94096.59,Other urban,Urban,True,True,Courier E,1,None,Delivered,1363.2,0.0,0.0
+JM-01095,2026-07-19,Prepaid,32548.13,Abuja,Urban,True,True,Courier B,1,None,Delivered,1922.03,0.0,0.0
+JM-01096,2026-05-07,COD,10149.22,Rural,Rural,True,True,Courier E,1,None,Delivered,969.9,0.0,80.0
+JM-01097,2026-01-28,COD,18473.53,Abuja,Urban,True,True,Courier B,1,None,Delivered,2137.01,0.0,0.0
+JM-01098,2026-11-13,COD,44464.45,Other urban,Urban,True,True,Courier A,1,None,Delivered,1262.1,0.0,80.0
+JM-01099,2026-04-18,COD,33824.16,Port Harcourt,Urban,True,False,Courier A,1,Customer unavailable,Failed,1175.48,0.0,80.0
+JM-01100,2026-09-28,COD,74278.25,Port Harcourt,Urban,True,True,Courier E,2,Customer unavailable,Failed,1188.01,1078.46,120.0
+JM-01101,2026-10-02,COD,32024.31,Abuja,Urban,True,True,Courier B,1,None,Delivered,842.61,0.0,30.0
+JM-01102,2026-09-09,COD,3209.85,Lagos Mainland,Urban,True,True,Courier E,1,None,Delivered,814.81,0.0,120.0
+JM-01103,2026-03-14,COD,140753.0,Abuja,Urban,False,True,Courier E,1,Incorrect/incomplete address,Failed,1946.89,0.0,50.0
+JM-01104,2026-04-24,COD,6509.7,Peri-urban,Peri-urban,True,True,Courier D,1,None,Delivered,2348.82,0.0,30.0
+JM-01105,2026-09-27,COD,8979.24,Port Harcourt,Urban,True,True,Courier D,1,Customer unavailable,Failed,1848.5,0.0,80.0
+JM-01106,2026-03-09,Prepaid,20579.39,Ibadan,Urban,True,True,Courier B,1,None,Delivered,2426.54,0.0,30.0
+JM-01107,2026-09-24,COD,57295.7,Abuja,Urban,True,True,Courier B,1,None,Delivered,2532.56,0.0,0.0
+JM-01108,2026-04-02,Prepaid,14199.22,Kano,Urban,True,True,Courier A,1,None,Delivered,939.83,0.0,120.0
+JM-01109,2026-10-24,Prepaid,21704.41,Abuja,Urban,True,True,Courier E,1,None,Delivered,838.71,0.0,80.0
+JM-01110,2026-02-16,COD,16469.64,Port Harcourt,Urban,True,True,Courier D,1,None,Delivered,1857.39,0.0,120.0
+JM-01111,2026-08-05,COD,19110.59,Lagos Mainland,Urban,True,True,Courier E,1,Customer unavailable,Failed,1563.82,0.0,0.0
+JM-01112,2026-06-30,COD,20425.51,Enugu,Urban,True,True,Courier C,1,Customer unavailable,Failed,1078.53,0.0,80.0
+JM-01113,2026-01-28,Prepaid,65427.02,Rural,Rural,True,True,Courier E,1,None,Delivered,1322.09,0.0,0.0
+JM-01114,2026-11-06,COD,13166.95,Peri-urban,Peri-urban,True,False,Courier E,1,None,Delivered,988.35,0.0,120.0
+JM-01115,2026-07-01,COD,34695.25,Abuja,Urban,True,True,Courier B,1,Courier delay,Delivered,1696.38,0.0,80.0
+JM-01116,2026-03-18,Prepaid,69980.54,Lagos Island,Urban,True,False,Courier D,1,Courier delay,Failed,854.09,0.0,0.0
+JM-01117,2026-10-10,Prepaid,26097.37,Port Harcourt,Urban,True,True,Courier D,1,Customer refusal,Customer refused,1331.91,0.0,50.0
+JM-01118,2026-11-28,COD,23208.34,Peri-urban,Peri-urban,True,False,Courier C,1,None,Delivered,723.72,0.0,30.0
+JM-01119,2026-01-29,COD,5730.43,Lagos Mainland,Urban,True,True,Courier C,1,None,Delivered,977.64,0.0,80.0
+JM-01120,2026-01-13,Prepaid,12233.72,Ibadan,Urban,True,True,Courier B,1,None,Delivered,1322.03,0.0,50.0
+JM-01121,2026-10-17,COD,17864.56,Abuja,Urban,True,True,Courier E,1,Customer unavailable,Failed,2572.52,0.0,120.0
+JM-01122,2026-02-19,COD,70999.74,Enugu,Urban,True,True,Courier D,2,Customer unavailable,Failed,2459.34,496.39,50.0
+JM-01123,2026-11-21,Prepaid,30042.87,Lagos Island,Urban,True,True,Courier E,1,None,Delivered,1674.87,0.0,120.0
+JM-01124,2026-11-14,COD,16940.72,Peri-urban,Peri-urban,True,True,Courier E,1,Customer unavailable,Failed,799.38,0.0,0.0
+JM-01125,2026-05-20,Prepaid,22978.43,Peri-urban,Peri-urban,True,True,Courier D,1,None,Delivered,2070.64,0.0,120.0
+JM-01126,2026-04-29,COD,18112.86,Port Harcourt,Urban,True,False,Courier A,1,None,Delivered,1546.35,0.0,80.0
+JM-01127,2026-11-15,COD,27227.81,Rural,Rural,True,True,Courier E,1,None,Delivered,1083.64,0.0,30.0
+JM-01128,2026-05-18,Prepaid,7410.23,Other urban,Urban,True,True,Courier C,1,None,Delivered,2599.9,0.0,80.0
+JM-01129,2026-10-22,COD,20044.66,Lagos Island,Urban,True,True,Courier E,1,None,Delivered,1307.36,0.0,0.0
+JM-01130,2026-02-25,COD,16936.78,Kano,Urban,True,True,Courier E,1,None,Delivered,1712.97,0.0,120.0
+JM-01131,2026-05-02,Prepaid,72545.85,Port Harcourt,Urban,True,True,Courier D,1,None,Delivered,973.3,0.0,50.0
+JM-01132,2026-08-28,COD,19242.46,Ibadan,Urban,True,True,Courier B,1,Courier delay,Failed,1878.63,0.0,80.0
+JM-01133,2026-05-21,Prepaid,2500.0,Port Harcourt,Urban,True,False,Courier C,1,Customer unavailable,Delivered,1144.04,0.0,80.0
+JM-01134,2026-04-12,COD,51188.11,Port Harcourt,Urban,True,True,Courier E,1,Customer refusal,Customer refused,798.62,0.0,120.0
+JM-01135,2026-11-06,COD,121467.83,Ibadan,Urban,False,False,Courier B,2,Recovered after redelivery,Delivered,992.52,360.34,80.0
+JM-01136,2026-11-28,COD,6615.5,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,1772.84,0.0,30.0
+JM-01137,2026-04-30,COD,12306.89,Abuja,Urban,True,True,Courier C,1,None,Delivered,836.59,0.0,0.0
+JM-01138,2026-08-23,COD,28975.22,Lagos Mainland,Urban,True,True,Courier B,1,None,Delivered,2080.03,0.0,120.0
+JM-01139,2026-09-19,COD,27337.09,Port Harcourt,Urban,True,True,Courier A,1,None,Delivered,2535.32,0.0,50.0
+JM-01140,2026-10-28,COD,18705.42,Lagos Island,Urban,True,True,Courier E,1,Customer unavailable,Failed,2389.65,0.0,80.0
+JM-01141,2026-11-23,COD,24104.12,Rural,Rural,False,True,Courier A,1,Incorrect/incomplete address,Failed,1734.61,0.0,120.0
+JM-01142,2026-06-26,COD,15307.66,Peri-urban,Peri-urban,True,True,Courier C,1,None,Delivered,1554.11,0.0,120.0
+JM-01143,2026-10-21,Prepaid,14852.67,Lagos Mainland,Urban,True,True,Courier E,1,None,Delivered,952.63,0.0,0.0
+JM-01144,2026-02-25,COD,10795.8,Abuja,Urban,True,True,Courier E,1,Customer unavailable,Failed,1109.57,0.0,80.0
+JM-01145,2026-07-10,COD,67875.54,Lagos Mainland,Urban,True,True,Courier B,1,None,Delivered,1927.42,0.0,120.0
+JM-01146,2026-11-25,COD,18709.51,Other urban,Urban,True,True,Courier A,1,None,Delivered,1626.33,0.0,30.0
+JM-01147,2026-03-19,COD,57877.73,Other urban,Urban,True,True,Courier E,1,None,Delivered,1161.16,0.0,50.0
+JM-01148,2026-02-18,COD,15691.05,Ibadan,Urban,True,False,Courier E,1,Customer unavailable,Failed,1667.7,0.0,80.0
+JM-01149,2026-05-15,COD,16313.27,Other urban,Urban,True,True,Courier E,1,None,Delivered,1965.56,0.0,0.0
+JM-01150,2026-08-15,COD,23613.94,Enugu,Urban,True,True,Courier A,1,None,Delivered,2511.59,0.0,30.0
+JM-01151,2026-07-05,COD,13780.24,Lagos Mainland,Urban,True,True,Courier A,1,Courier delay,Failed,2311.02,0.0,30.0
+JM-01152,2026-11-06,COD,32870.54,Lagos Island,Urban,True,True,Courier A,1,None,Delivered,1273.68,0.0,0.0
+JM-01153,2026-11-11,COD,18563.0,Ibadan,Urban,True,True,Courier A,1,None,Delivered,1368.5,0.0,30.0
+JM-01154,2026-02-21,COD,28328.0,Port Harcourt,Urban,True,True,Courier E,1,None,Delivered,1229.32,0.0,120.0
+JM-01155,2026-08-02,COD,39857.83,Port Harcourt,Urban,True,True,Courier C,1,Customer unavailable,Failed,2164.24,0.0,0.0
+JM-01156,2026-10-14,Prepaid,73427.77,Peri-urban,Peri-urban,True,True,Courier D,1,None,Delivered,2101.87,0.0,30.0
+JM-01157,2026-07-31,Prepaid,13324.16,Peri-urban,Peri-urban,True,True,Courier C,1,None,Delivered,1999.17,0.0,120.0
+JM-01158,2026-07-23,Prepaid,33465.9,Lagos Island,Urban,True,True,Courier A,1,Customer refusal,Customer refused,2178.32,0.0,80.0
+JM-01159,2026-04-02,COD,39044.68,Other urban,Urban,True,True,Courier D,1,None,Delivered,2084.55,0.0,80.0
+JM-01160,2026-07-12,COD,43529.79,Abuja,Urban,True,True,Courier E,1,None,Delivered,1315.18,0.0,50.0
+JM-01161,2026-03-06,COD,25305.5,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,896.59,0.0,30.0
+JM-01162,2026-08-08,COD,8390.6,Lagos Mainland,Urban,True,False,Courier D,1,None,Delivered,2033.02,0.0,50.0
+JM-01163,2026-10-26,COD,44836.77,Lagos Mainland,Urban,True,True,Courier B,1,None,Delivered,1853.24,0.0,120.0
+JM-01164,2026-11-19,COD,29693.85,Lagos Mainland,Urban,True,True,Courier B,1,None,Delivered,926.71,0.0,0.0
+JM-01165,2026-04-11,Prepaid,15903.15,Port Harcourt,Urban,True,True,Courier B,1,None,Delivered,1673.73,0.0,0.0
+JM-01166,2026-05-21,Prepaid,25678.63,Enugu,Urban,True,True,Courier E,1,None,Delivered,2274.23,0.0,30.0
+JM-01167,2026-03-19,COD,65281.66,Lagos Mainland,Urban,True,True,Courier C,1,None,Delivered,1190.95,0.0,0.0
+JM-01168,2026-05-17,COD,54060.09,Enugu,Urban,True,True,Courier C,1,Courier delay,Failed,1960.66,0.0,120.0
+JM-01169,2026-10-16,COD,14425.48,Abuja,Urban,True,True,Courier D,1,None,Delivered,2495.28,0.0,50.0
+JM-01170,2026-11-26,Prepaid,26093.9,Enugu,Urban,True,True,Courier B,1,Customer unavailable,Delivered,1471.83,0.0,30.0
+JM-01171,2026-11-08,Prepaid,21353.99,Abuja,Urban,True,True,Courier C,1,None,Delivered,1424.88,0.0,80.0
+JM-01172,2026-05-14,COD,36662.72,Other urban,Urban,True,True,Courier C,1,Customer unavailable,Failed,1745.25,0.0,0.0
+JM-01173,2026-04-21,Prepaid,15046.47,Lagos Mainland,Urban,True,True,Courier E,1,Courier delay,Delivered,890.42,0.0,30.0
+JM-01174,2026-03-23,COD,109097.59,Ibadan,Urban,True,True,Courier D,1,None,Delivered,981.38,0.0,80.0
+JM-01175,2026-01-17,COD,43231.3,Port Harcourt,Urban,True,False,Courier A,1,Customer refusal,Customer refused,1944.77,0.0,50.0
+JM-01176,2026-06-03,COD,79743.13,Lagos Mainland,Urban,False,False,Courier A,1,Unable to locate address,Failed,1204.57,0.0,0.0
+JM-01177,2026-06-27,COD,73360.18,Lagos Mainland,Urban,True,True,Courier E,1,None,Delivered,1920.95,0.0,50.0
+JM-01178,2026-04-07,Prepaid,28250.49,Other urban,Urban,True,True,Courier D,1,None,Delivered,1215.12,0.0,0.0
+JM-01179,2026-07-09,Prepaid,42151.36,Lagos Island,Urban,True,False,Courier E,1,None,Delivered,1041.05,0.0,50.0
+JM-01180,2026-11-20,Prepaid,32771.26,Abuja,Urban,True,True,Courier C,1,None,Delivered,1898.19,0.0,120.0
+JM-01181,2026-10-22,COD,16005.74,Lagos Island,Urban,True,True,Courier E,1,None,Delivered,2376.6,0.0,0.0
+JM-01182,2026-10-09,COD,30111.91,Enugu,Urban,True,True,Courier B,1,Courier delay,Failed,1041.88,0.0,80.0
+JM-01183,2026-10-18,COD,54264.76,Kano,Urban,True,True,Courier C,1,None,Delivered,1149.51,0.0,120.0
+JM-01184,2026-02-03,Prepaid,9744.72,Port Harcourt,Urban,True,True,Courier E,1,None,Delivered,2201.68,0.0,50.0
+JM-01185,2026-02-19,COD,7483.19,Abuja,Urban,True,False,Courier D,1,None,Delivered,1294.8,0.0,50.0
+JM-01186,2026-06-18,COD,12139.48,Port Harcourt,Urban,False,True,Courier A,1,Unable to locate address,Failed,1757.52,0.0,80.0
+JM-01187,2026-08-01,COD,93484.26,Peri-urban,Peri-urban,False,True,Courier E,1,Incorrect/incomplete address,Failed,1788.75,0.0,30.0
+JM-01188,2026-01-20,Prepaid,29415.5,Other urban,Urban,True,True,Courier C,1,None,Delivered,1854.83,0.0,50.0
+JM-01189,2026-03-29,COD,13672.67,Other urban,Urban,True,True,Courier B,1,None,Delivered,1155.94,0.0,120.0
+JM-01190,2026-10-23,COD,18537.05,Peri-urban,Peri-urban,True,False,Courier C,2,Customer unavailable,Failed,2090.48,846.05,50.0
+JM-01191,2026-10-05,COD,10313.44,Lagos Mainland,Urban,True,True,Courier A,1,Customer unavailable,Failed,1650.0,0.0,0.0
+JM-01192,2026-09-19,COD,6267.41,Other urban,Urban,True,True,Courier A,1,Customer refusal,Customer refused,1892.59,0.0,0.0
+JM-01193,2026-09-26,COD,38252.81,Lagos Mainland,Urban,True,True,Courier A,1,None,Delivered,2295.46,0.0,80.0
+JM-01194,2026-04-12,Prepaid,17196.22,Abuja,Urban,True,True,Courier C,1,None,Delivered,1459.47,0.0,80.0
+JM-01195,2026-03-01,COD,103862.36,Port Harcourt,Urban,True,True,Courier D,1,None,Delivered,1087.77,0.0,0.0
+JM-01196,2026-10-26,COD,51793.33,Port Harcourt,Urban,True,True,Courier E,1,None,Delivered,711.89,0.0,30.0
+JM-01197,2026-11-08,COD,21440.68,Abuja,Urban,True,True,Courier E,1,Customer unavailable,Delivered,2553.61,0.0,50.0
+JM-01198,2026-01-21,Prepaid,81065.47,Lagos Island,Urban,True,True,Courier C,1,None,Delivered,2278.54,0.0,0.0
+JM-01199,2026-07-09,COD,16923.57,Lagos Mainland,Urban,True,True,Courier B,1,None,Delivered,2488.78,0.0,30.0
+JM-01200,2026-09-05,COD,22817.69,Rural,Rural,True,False,Courier C,1,Courier delay,Failed,1162.08,0.0,50.0
