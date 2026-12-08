@@ -1,0 +1,16 @@
+Field,Description,Expected type
+Order_ID,Unique anonymised order reference,Text
+Order_Date,Order creation date,Date
+Payment_Method,COD or Prepaid,Category
+Order_Value_NGN,Order value in naira,Numeric
+Delivery_Zone,Coarse delivery zone,Category
+Zone_Type,Urban / Peri-urban / Rural,Category
+Address_Valid,Whether address validation passed,Boolean
+Customer_Confirmed,Whether customer confirmation is recorded,Boolean
+Courier_ID,Anonymised courier identifier,Category
+Delivery_Attempts,Number of delivery attempts,Integer
+Failure_Reason,Standardised operational reason,Category
+Delivery_Status,Delivered / Failed / Customer refused,Category
+Delivery_Cost_NGN,Base delivery cost in naira,Numeric
+Redelivery_Cost_NGN,Additional redelivery cost in naira,Numeric
+Intervention_Cost_NGN,Cost of intervention in naira,Numeric
