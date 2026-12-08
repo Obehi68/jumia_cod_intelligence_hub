@@ -255,7 +255,7 @@ st.caption(
     "This section compares delivery performance and intervention "
     "activity across delivery zones to identify differences in service "
     "outcomes and potential inconsistencies in review activity.")
-    fair=filtered.groupby("Zone_Type",as_index=False).agg(Orders=("Order_ID","count"),Review_triggered=("Rule_Indicator",lambda s:(s>0).sum()),Delivered=("Delivery_Status",lambda s:(s=="Delivered").sum()))
+fair=filtered.groupby("Zone_Type",as_index=False).agg(Orders=("Order_ID","count"),Review_triggered=("Rule_Indicator",lambda s:(s>0).sum()),Delivered=("Delivery_Status",lambda s:(s=="Delivered").sum()))
     fair["Trigger rate"]=fair["Review_triggered"]/fair["Orders"]
     fair["Delivery success rate"]=fair["Delivered"]/fair["Orders"]
     st.dataframe(fair.style.format({"Trigger rate":"{:.1%}","Delivery success rate":"{:.1%}"}),use_container_width=True)
