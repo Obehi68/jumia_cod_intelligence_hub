@@ -25,7 +25,7 @@ REQUIRED = [
 
 @st.cache_data
 def load_sample():
-    return pd.read_csv(Path(sample_orders.csv)
+    return pd.read_csv(Path(sample_orders.csv))
 
 def normalise_bool(series):
     if series.dtype == bool:
