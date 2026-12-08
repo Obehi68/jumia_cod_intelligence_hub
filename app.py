@@ -258,8 +258,8 @@ st.caption(
 fair=filtered.groupby("Zone_Type",as_index=False).agg(Orders=("Order_ID","count"),Review_triggered=("Rule_Indicator",lambda s:(s>0).sum()),Delivered=("Delivery_Status",lambda s:(s=="Delivered").sum()))
 fair["Trigger rate"]=fair["Review_triggered"]/fair["Orders"]
 fair["Delivery success rate"]=fair["Delivered"]/fair["Orders"]
-    st.dataframe(fair.style.format({"Trigger rate":"{:.1%}","Delivery success rate":"{:.1%}"}),use_container_width=True)
-    st.caption("Differences are signals for investigation, not proof of unfairness or customer behaviour. Check sample sizes, logistics conditions, missingness and intervention outcomes before drawing conclusions.")
+st.dataframe(fair.style.format({"Trigger rate":"{:.1%}","Delivery success rate":"{:.1%}"}),use_container_width=True)
+st.caption("Differences are signals for investigation, not proof of unfairness or customer behaviour. Check sample sizes, logistics conditions, missingness and intervention outcomes before drawing conclusions.")
 
 st.divider()
 st.subheader("Export filtered dataset")
