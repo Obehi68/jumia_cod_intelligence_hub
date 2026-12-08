@@ -239,7 +239,7 @@ with tab3:
 
 with tab4:
     st.subheader("Data quality checks")
-     st.caption(
+    st.caption(
         "This section assesses the completeness and consistency "
         "of the uploaded delivery data. It identifies missing values "
         "and potential data issues that may affect analytical results."
