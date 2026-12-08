@@ -223,16 +223,20 @@ with tab3:
     m[0].metric("Estimated failures prevented",f"{failures_prevented:,.1f}")
     m[1].metric("Estimated savings",money(savings))
     m[2].metric("Intervention spend",money(spend))
-    m[3].metric("Estimated net benefit",money(net),delta=money(net))
+    m[3].metric(
+    "Estimated net benefit",
+    money(net),
+    delta=net,
+    delta_color="normal"
+)
     if net>0:
         st.success("Positive estimated net benefit under these assumptions. Validate through a controlled pilot before scaling.")
     elif net<0:
         st.warning("Negative estimated net benefit under these assumptions. Revisit targeting, cost or effectiveness.")
     else:
         st.info("Break-even under these assumptions.")
-    st.write("**Formula**")
-    st.latex(r"\text{Net benefit} = (N \times p_f \times r \times C_a) - (N \times C_i + C_f)")
-    st.caption("N = targeted orders; p_f = baseline failure rate; r = share of failures prevented; C_a = genuinely avoidable cost per prevented failure; C_i = intervention cost per order; C_f = fixed pilot cost. Do not assume the full fulfilment cost is avoidable.")
+    st.caption(
+    "Illustrative estimates. Actual savings depend on costs ")
 
 with tab4:
     st.subheader("Data quality checks")
