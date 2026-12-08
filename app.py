@@ -239,6 +239,11 @@ with tab3:
 
 with tab4:
     st.subheader("Data quality checks")
+     st.caption(
+        "This section assesses the completeness and consistency "
+        "of the uploaded delivery data. It identifies missing values "
+        "and potential data issues that may affect analytical results."
+    )
     quality=pd.DataFrame({
         "Field":["Order_ID","Order_Date","Address_Valid","Customer_Confirmed","Failure_Reason","Delivery_Status","Delivery_Cost_NGN"],
         "Missing values":[df[c].isna().sum() if c in df else 0 for c in ["Order_ID","Order_Date","Address_Valid","Customer_Confirmed","Failure_Reason","Delivery_Status","Delivery_Cost_NGN"]],
@@ -246,6 +251,10 @@ with tab4:
     })
     st.dataframe(quality.style.format({"Completeness (%)":"{:.1f}%"}),use_container_width=True,hide_index=True)
     st.subheader("Fairness / service monitoring")
+st.caption(
+    "This section compares delivery performance and intervention "
+    "activity across delivery zones to identify differences in service "
+    "outcomes and potential inconsistencies in review activity.")
     fair=filtered.groupby("Zone_Type",as_index=False).agg(Orders=("Order_ID","count"),Review_triggered=("Rule_Indicator",lambda s:(s>0).sum()),Delivered=("Delivery_Status",lambda s:(s=="Delivered").sum()))
     fair["Trigger rate"]=fair["Review_triggered"]/fair["Orders"]
     fair["Delivery success rate"]=fair["Delivered"]/fair["Orders"]
