@@ -122,19 +122,92 @@ except Exception as e:
 df = add_decision_logic(df)
 st.sidebar.caption(f"Source: {data_source} • {len(df):,} valid rows")
 
-min_date, max_date = df["Order_Date"].min().date(), df["Order_Date"].max().date()
-date_range = st.sidebar.date_input("Order date range", value=(min_date,max_date), min_value=min_date, max_value=max_date)
-if isinstance(date_range, tuple) and len(date_range)==2:
-    d0,d1=date_range
-else:
-    d0,d1=min_date,max_date
-filtered=df[(df["Order_Date"].dt.date>=d0)&(df["Order_Date"].dt.date<=d1)].copy()
-for col, label in [("Delivery_Zone","Delivery zone"),("Courier_ID","Courier"),("Payment_Method","Payment method"),("Delivery_Status","Delivery status")]:
-    opts=sorted(filtered[col].dropna().astype(str).unique().tolist())
-    chosen=st.sidebar.multiselect(label,opts,default=opts)
-    filtered=filtered[filtered[col].astype(str).isin(chosen)]
 
+# Get date boundaries from the dataset
+min_date = df["Order_Date"].min().date()
+max_date = df["Order_Date"].max().date()
+
+# Get all available filter options from the original dataset
+all_zones = sorted(df["Delivery_Zone"].dropna().astype(str).unique().tolist())
+all_couriers = sorted(df["Courier_ID"].dropna().astype(str).unique().tolist())
+all_payments = sorted(df["Payment_Method"].dropna().astype(str).unique().tolist())
+all_statuses = sorted(df["Delivery_Status"].dropna().astype(str).unique().tolist())
+
+# Reset filters button
+if st.sidebar.button("Reset filters", use_container_width=True):
+
+    st.session_state["date_filter"] = (min_date, max_date)
+    st.session_state["zone_filter"] = all_zones
+    st.session_state["courier_filter"] = all_couriers
+    st.session_state["payment_filter"] = all_payments
+    st.session_state["status_filter"] = all_statuses
+
+    st.rerun()
+
+# Date filter
+date_range = st.sidebar.date_input(
+    "Order date range",
+    value=(min_date, max_date),
+    min_value=min_date,
+    max_value=max_date,
+    key="date_filter"
+)
+
+if isinstance(date_range, tuple) and len(date_range) == 2:
+    d0, d1 = date_range
+else:
+    d0, d1 = min_date, max_date
+
+# Delivery zone filter
+selected_zones = st.sidebar.multiselect(
+    "Delivery zone",
+    options=all_zones,
+    default=all_zones,
+    key="zone_filter"
+)
+
+# Courier filter
+selected_couriers = st.sidebar.multiselect(
+    "Courier",
+    options=all_couriers,
+    default=all_couriers,
+    key="courier_filter"
+)
+
+# Payment method filter
+selected_payments = st.sidebar.multiselect(
+    "Payment method",
+    options=all_payments,
+    default=all_payments,
+    key="payment_filter"
+)
+
+# Delivery status filter
+selected_statuses = st.sidebar.multiselect(
+    "Delivery status",
+    options=all_statuses,
+    default=all_statuses,
+    key="status_filter"
+)
+
+# Apply all selected filters
+filtered = df[
+    (df["Order_Date"].dt.date >= d0) &
+    (df["Order_Date"].dt.date <= d1) &
+    (df["Delivery_Zone"].astype(str).isin(selected_zones)) &
+    (df["Courier_ID"].astype(str).isin(selected_couriers)) &
+    (df["Payment_Method"].astype(str).isin(selected_payments)) &
+    (df["Delivery_Status"].astype(str).isin(selected_statuses))
+].copy()
+
+# Handle empty results
 if filtered.empty:
+    st.warning(
+        "No orders match the selected filters. "
+        "Adjust the filters in the sidebar."
+    )
+    st.stop()
+
     st.warning("No orders match the selected filters. Adjust the filters in the sidebar.")
     st.stop()
 
