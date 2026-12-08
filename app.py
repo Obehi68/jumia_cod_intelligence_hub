@@ -25,7 +25,7 @@ REQUIRED = [
 
 @st.cache_data
 def load_sample():
-    return pd.read_csv(Path(jumia_cod_intelligence_hub/sample_orders.csv))
+    return pd.read_csv(sample_orders.csv))
 def normalise_bool(series):
     if series.dtype == bool:
         return series
